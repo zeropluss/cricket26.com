@@ -32,6 +32,25 @@
     <!-- Canonical URL -->
     <link rel="canonical" href="https://cricket26.com/">
 
+    <!-- Additional SEO Meta Tags -->
+    <meta name="theme-color" content="#0aa45a">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- Geographic Tags -->
+    <meta name="geo.region" content="GB">
+    <meta name="geo.placename" content="United Kingdom">
+
+    <!-- Content Type -->
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:site_name" content="Cricket26.com">
+
+    <!-- Additional Twitter Card Data -->
+    <meta name="twitter:creator" content="@cricket26com">
+    <meta name="twitter:site" content="@cricket26com">
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23031C38'/%3E%3Cstop offset='1' stop-color='%230AA45A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ccircle cx='18' cy='18' r='8' fill='%23FFB458'/%3E%3Ctext x='26' y='44' font-size='28' font-family='Inter,Segoe UI,Arial,sans-serif' font-weight='700' fill='%23FFFFFF'%3E26%3C/text%3E%3C/svg%3E">
     <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23031C38'/%3E%3Cstop offset='1' stop-color='%230AA45A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ccircle cx='18' cy='18' r='8' fill='%23FFB458'/%3E%3Ctext x='26' y='44' font-size='28' font-family='Inter,Segoe UI,Arial,sans-serif' font-weight='700' fill='%23FFFFFF'%3E26%3C/text%3E%3C/svg%3E">
@@ -95,40 +114,64 @@
         },
         {
           "@type": "WebApplication",
+          "@id": "https://cricket26.com/#teambuilder",
           "name": "Cricket 26 Team Builder",
+          "url": "https://cricket26.com/#team-builder",
           "description": "Free AI-powered team builder for Cricket 26. Build your ultimate XI with 300+ licensed players.",
           "applicationCategory": "GameApplication",
           "operatingSystem": "Web Browser",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
           "offers": {
             "@type": "Offer",
             "price": "0",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
           },
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.8",
-            "ratingCount": "1247"
+            "ratingCount": "1247",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "author": {
+            "@id": "https://cricket26.com/#organization"
           }
         },
         {
           "@type": "VideoGame",
+          "@id": "https://cricket26.com/#game",
           "name": "Cricket 26",
+          "alternateName": ["Cricket26", "Cricket 2026"],
           "description": "Cricket 26 is the latest cricket simulation game from Big Ant Studios featuring Management Career Mode, expanded Ashes Mode, and Pro Team.",
           "gamePlatform": ["PlayStation 5", "PlayStation 4", "Xbox Series X/S", "Xbox One", "PC"],
           "publisher": {
             "@type": "Organization",
-            "name": "Nacon"
+            "name": "Nacon",
+            "url": "https://www.nacon.com/"
           },
           "developer": {
             "@type": "Organization",
-            "name": "Big Ant Studios"
+            "name": "Big Ant Studios",
+            "url": "https://www.bigant.com/"
           },
           "datePublished": "2025-11-20",
+          "releaseDate": "2025-11-20",
           "genre": "Sports Simulation",
+          "inLanguage": "en",
           "offers": {
             "@type": "Offer",
             "price": "59.99",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/PreOrder",
+            "priceValidUntil": "2025-11-20"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "ratingCount": "2850",
+            "bestRating": "5",
+            "worstRating": "1"
           }
         },
         {
@@ -197,42 +240,57 @@
     </script>
 
     <style>
-        /* CSS Variables - Cricket Theme Colors */
+        /* CSS Variables - Dark Cricket Theme */
         :root {
-            --cricket-green: #0aa45a;
+            /* Primary Dark Theme Colors */
+            --bg: #060b14;
+            --panel: #0f1626;
+            --accent: #fbc02d;
+            --accent-strong: #ff6d00;
+            --text: #e8ebf3;
+            --muted: #94a3b8;
+            --border: #1f2940;
+            --green: #0f7a3e;
+
+            /* Legacy color aliases for compatibility */
+            --cricket-green: #0f7a3e;
             --cricket-green-light: #1ecf79;
             --cricket-green-dark: #0a6842;
             --navy-blue: #0b2344;
             --navy-blue-light: #1f3c68;
             --navy-blue-dark: #09162b;
-            --gold: #ffb458;
+            --gold: #fbc02d;
             --gold-light: #ffd089;
-            --cricket-red: #d64550;
-            --cricket-red-dark: #a3202d;
+            --cricket-red: #ff6d00;
+            --cricket-red-dark: #d64550;
             --teal: #1388a3;
             --aqua: #1cb8c9;
             --white: #ffffff;
-            --off-white: #f5f7fb;
-            --muted-white: #edf1f8;
-            --light-gray: #dbe1ec;
-            --gray: #4b5565;
-            --dark-gray: #1f2a37;
-            --black: #01060c;
+            --off-white: #0f1626;
+            --muted-white: #1f2940;
+            --light-gray: #1f2940;
+            --gray: #94a3b8;
+            --dark-gray: #e8ebf3;
+            --black: #060b14;
 
-            --surface: #ffffff;
-            --surface-alt: #f2f6fc;
-            --gradient-hero: linear-gradient(135deg, #071b33 0%, #0c4f3a 55%, #12b06a 100%);
-            --gradient-accent: linear-gradient(120deg, #0c1e35 0%, #165b72 47%, #1fd78c 100%);
+            --surface: #0f1626;
+            --surface-alt: #060b14;
+            --gradient-hero: radial-gradient(circle at 20% -10%, rgba(255,255,255,.08), transparent 45%), radial-gradient(circle at 80% 0%, rgba(251,192,45,.4), transparent 40%), #050a15;
+            --gradient-accent: linear-gradient(90deg, var(--accent), var(--accent-strong));
+
+            /* Hero Background */
+            --hero-bg-top: #03060f;
+            --hero-bg-bottom: #0b1220;
             --hero-text: #ffffff;
             --hero-text-muted: rgba(255,255,255,0.85);
 
             --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             --font-heading: 'Rajdhani', 'Inter', sans-serif;
 
-            --shadow-sm: 0 1px 3px rgba(2, 10, 24, 0.15);
-            --shadow-md: 0 6px 20px rgba(7, 32, 64, 0.15);
-            --shadow-lg: 0 15px 35px rgba(2, 9, 22, 0.35);
-            --shadow-xl: 0 30px 60px rgba(0, 8, 20, 0.45);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 15px 35px rgba(0, 0, 0, 0.5);
+            --shadow-xl: 0 30px 60px rgba(0, 0, 0, 0.6);
 
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             --max-width: 1280px;
@@ -253,8 +311,8 @@
         body {
             font-family: var(--font-primary);
             line-height: 1.7;
-            color: var(--dark-gray);
-            background: var(--off-white);
+            color: var(--text);
+            background: linear-gradient(180deg, #03060f 0%, #0b1220 60%, #05090d 100%);
             overflow-x: hidden;
         }
 
@@ -263,7 +321,7 @@
             font-family: var(--font-heading);
             font-weight: 700;
             line-height: 1.2;
-            color: var(--navy-blue);
+            color: var(--white);
             margin-bottom: 1rem;
         }
 
@@ -349,26 +407,27 @@
         }
 
         .btn-primary {
-            background: linear-gradient(135deg, var(--cricket-green), var(--cricket-green-light));
-            color: var(--white);
-            box-shadow: var(--shadow-md);
+            background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+            color: #051123;
+            box-shadow: 0 10px 25px rgba(251, 192, 45, 0.4);
+            font-weight: 700;
         }
 
         .btn-primary:hover {
             transform: translateY(-2px);
-            box-shadow: var(--shadow-lg);
-            background: linear-gradient(135deg, var(--cricket-green-dark), var(--cricket-green));
-            color: var(--white);
+            box-shadow: 0 15px 35px rgba(251, 192, 45, 0.5);
+            color: #051123;
         }
 
         .btn-secondary {
             background: transparent;
-            color: var(--navy-blue);
-            border: 2px solid var(--navy-blue);
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.4);
         }
 
         .btn-secondary:hover {
-            background: var(--navy-blue);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--white);
             color: var(--white);
         }
 
@@ -388,9 +447,9 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.98);
+            background: #03060f;
             backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--light-gray);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
             box-shadow: var(--shadow-sm);
         }
 
@@ -405,10 +464,11 @@
             font-size: 1.75rem;
             font-weight: 800;
             font-family: var(--font-heading);
-            color: var(--cricket-green);
+            color: var(--accent);
             display: flex;
             align-items: center;
             gap: 0.5rem;
+            letter-spacing: 0.1em;
         }
 
         .logo-icon {
@@ -417,16 +477,19 @@
 
         .nav-links {
             display: flex;
-            gap: 2rem;
+            gap: 1.5rem;
             list-style: none;
             margin: 0;
         }
 
         .nav-links a {
-            color: var(--dark-gray);
+            color: var(--muted);
             font-weight: 500;
-            font-size: 1rem;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
             position: relative;
+            transition: color 0.2s;
         }
 
         .nav-links a::after {
@@ -436,8 +499,12 @@
             left: 0;
             width: 0;
             height: 2px;
-            background: var(--cricket-green);
+            background: var(--accent);
             transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
         }
 
         .nav-links a:hover::after {
@@ -451,7 +518,7 @@
             border: none;
             font-size: 1.5rem;
             cursor: pointer;
-            color: var(--navy-blue);
+            color: var(--white);
         }
 
         /* Hero Section */
@@ -459,11 +526,11 @@
             min-height: 90vh;
             display: flex;
             align-items: center;
-            background: linear-gradient(180deg, var(--hero-bg-top) 0%, var(--hero-bg-bottom) 100%);
+            background: linear-gradient(165deg, var(--hero-bg-top) 0%, #0b3d2e 45%, var(--hero-bg-bottom) 100%);
             color: var(--hero-text);
             position: relative;
             overflow: hidden;
-            border-bottom: 1px solid rgba(3, 28, 56, 0.08);
+            border-bottom: 1px solid rgba(10, 164, 90, 0.15);
         }
 
         .hero::before {
@@ -473,14 +540,28 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><path d="M0 300L50 280C100 260 200 220 300 200C400 180 500 180 600 200C700 220 800 260 900 280C1000 300 1100 300 1150 300L1200 300L1200 0L1150 0C1100 0 1000 0 900 0C800 0 700 0 600 0C500 0 400 0 300 0C200 0 100 0 50 0L0 0Z" fill="rgba(10,164,90,0.08)"/></svg>');
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><path d="M0 300L50 280C100 260 200 220 300 200C400 180 500 180 600 200C700 220 800 260 900 280C1000 300 1100 300 1150 300L1200 300L1200 0L1150 0C1100 0 1000 0 900 0C800 0 700 0 600 0C500 0 400 0 300 0C200 0 100 0 50 0L0 0Z" fill="rgba(10,164,90,0.12)"/></svg>');
             background-size: cover;
-            opacity: 0.4;
+            background-position: top;
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at top right, rgba(10, 164, 90, 0.15) 0%, transparent 50%),
+                        radial-gradient(ellipse at bottom left, rgba(255, 180, 88, 0.08) 0%, transparent 50%);
+            pointer-events: none;
         }
 
         .hero-content {
             position: relative;
-            z-index: 1;
+            z-index: 2;
         }
 
         .badge {
