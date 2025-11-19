@@ -882,7 +882,7 @@
         /* Insight + Keyword Sections */
         section.insight-section,
         section.insight-section:nth-child(even) {
-            background: var(--panel);
+            background: transparent;
             color: var(--text);
         }
 
@@ -891,10 +891,13 @@
             color: var(--white);
         }
 
-        section.insight-section .card {
-            background: var(--panel);
+        section.insight-section .card,
+        section.insight-section .matrix-card,
+        section.insight-section .insight-card {
+            background: var(--panel) !important;
             color: var(--text);
             border: 1px solid var(--border);
+            box-shadow: 0 20px 40px rgba(0,0,0,.35);
         }
 
         .matrix-grid,
@@ -1278,13 +1281,13 @@
                     Cricket26.com
                 </a>
                 <ul class="nav-links">
-                    <li><a href="#overview">About</a></li>
-                    <li><a href="#release-matrix">Release</a></li>
-                    <li><a href="#features">Features</a></li>
-                    <li><a href="#guides">Guides</a></li>
-                    <li><a href="#audience-insights">Insights</a></li>
-                    <li><a href="#players">Players</a></li>
-                    <li><a href="#roadmap">Roadmap</a></li>
+                    <li><a href="#overview">ABOUT</a></li>
+                    <li><a href="#release-matrix">RELEASE</a></li>
+                    <li><a href="#features">FEATURES</a></li>
+                    <li><a href="#management-mode">GUIDES</a></li>
+                    <li><a href="#audience-insights">INSIGHTS</a></li>
+                    <li><a href="#players">PLAYERS</a></li>
+                    <li><a href="#roadmap">ROADMAP</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ul>
                 <button class="mobile-menu-btn" aria-label="Menu">☰</button>
