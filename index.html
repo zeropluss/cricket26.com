@@ -240,54 +240,54 @@
     </script>
 
     <style>
-        /* CSS Variables - Light Cricket Theme */
+        /* CSS Variables - Dark Cricket Theme */
         :root {
-            --bg: #F5F7FB;
-            --panel: #FFFFFF;
-            --accent: #0AA45A;
-            --accent-strong: #27D28A;
-            --text: #0B1F33;
-            --muted: #5B6785;
-            --border: #E1E6EF;
-            --green: #0AA45A;
+            --bg: #060b14;
+            --panel: #0f1626;
+            --accent: #fbc02d;
+            --accent-strong: #ff6d00;
+            --text: #e8ebf3;
+            --muted: #94a3b8;
+            --border: #1f2940;
+            --green: #0f7a3e;
 
-            --cricket-green: #0AA45A;
-            --cricket-green-light: #31D687;
-            --cricket-green-dark: #05613D;
-            --navy-blue: #071D35;
-            --navy-blue-light: #0F3455;
-            --navy-blue-dark: #031122;
-            --gold: #FFB458;
-            --gold-light: #FFD38C;
-            --cricket-red: #E1574C;
-            --cricket-red-dark: #B03829;
-            --teal: #1999A4;
-            --aqua: #1CC8C5;
-            --white: #FFFFFF;
-            --off-white: #F1F4FB;
-            --muted-white: #E4EAF5;
-            --light-gray: #E1E6EF;
-            --gray: #5B6785;
-            --dark-gray: #1E2435;
-            --black: #01060C;
+            --cricket-green: #0f7a3e;
+            --cricket-green-light: #1ecf79;
+            --cricket-green-dark: #0a6842;
+            --navy-blue: #0b2344;
+            --navy-blue-light: #1f3c68;
+            --navy-blue-dark: #09162b;
+            --gold: #fbc02d;
+            --gold-light: #ffd089;
+            --cricket-red: #ff6d00;
+            --cricket-red-dark: #d64550;
+            --teal: #1388a3;
+            --aqua: #1cb8c9;
+            --white: #ffffff;
+            --off-white: #0f1626;
+            --muted-white: #1f2940;
+            --light-gray: #1f2940;
+            --gray: #94a3b8;
+            --dark-gray: #e8ebf3;
+            --black: #060b14;
 
-            --surface: #FFFFFF;
-            --surface-alt: #EEF2FF;
-            --gradient-hero: linear-gradient(135deg, #FDFDFF 0%, #F2FAFF 45%, #E5F8F0 100%);
-            --gradient-accent: linear-gradient(120deg, #031C38 0%, #0C5E74 47%, #1FD78C 100%);
+            --surface: #0f1626;
+            --surface-alt: #060b14;
+            --gradient-hero: radial-gradient(circle at 20% -10%, rgba(255,255,255,.08), transparent 45%), radial-gradient(circle at 80% 0%, rgba(251,192,45,.4), transparent 40%), #050a15;
+            --gradient-accent: linear-gradient(90deg, var(--accent), var(--accent-strong));
 
-            --hero-bg-top: #FDFDFF;
-            --hero-bg-bottom: #E4F2FF;
-            --hero-text: #051123;
-            --hero-text-muted: #5B6785;
+            --hero-bg-top: #03060f;
+            --hero-bg-bottom: #0b1220;
+            --hero-text: #ffffff;
+            --hero-text-muted: rgba(255,255,255,0.85);
 
             --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             --font-heading: 'Rajdhani', 'Inter', sans-serif;
 
-            --shadow-sm: 0 2px 8px rgba(15, 34, 67, 0.08);
-            --shadow-md: 0 10px 30px rgba(15, 34, 67, 0.12);
-            --shadow-lg: 0 20px 45px rgba(15, 34, 67, 0.16);
-            --shadow-xl: 0 35px 60px rgba(10, 24, 52, 0.18);
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 15px 35px rgba(0, 0, 0, 0.5);
+            --shadow-xl: 0 30px 60px rgba(0, 0, 0, 0.6);
 
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             --max-width: 1280px;
@@ -309,9 +309,7 @@
             font-family: var(--font-primary);
             line-height: 1.7;
             color: var(--text);
-            background: radial-gradient(circle at 20% 20%, rgba(31, 121, 158, 0.08), transparent 55%),
-                        radial-gradient(circle at 80% 0%, rgba(10, 164, 90, 0.08), transparent 50%),
-                        var(--bg);
+            background: linear-gradient(180deg, #03060f 0%, #0b1220 60%, #05090d 100%);
             overflow-x: hidden;
         }
 
@@ -320,7 +318,7 @@
             font-family: var(--font-heading);
             font-weight: 700;
             line-height: 1.2;
-            color: var(--navy-blue);
+            color: var(--white);
             margin-bottom: 1rem;
         }
 
