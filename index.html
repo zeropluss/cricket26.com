@@ -434,9 +434,9 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border);
+            background: #03060f;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
             box-shadow: var(--shadow-sm);
         }
 
@@ -491,7 +491,7 @@
         }
 
         .nav-links a:hover {
-            color: var(--cricket-green);
+            color: var(--white);
         }
 
         .nav-links a:hover::after {
@@ -505,7 +505,7 @@
             border: none;
             font-size: 1.5rem;
             cursor: pointer;
-            color: var(--navy-blue);
+            color: var(--white);
         }
 
         /* Hero Section */
@@ -625,17 +625,27 @@
 
         /* Cards */
         .card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 2rem;
-            box-shadow: var(--shadow-md);
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,.35);
             transition: var(--transition);
             height: 100%;
         }
 
+        .card h3 {
+            margin-top: 0;
+            color: var(--white);
+        }
+
+        .card p,
+        .card li {
+            color: var(--text);
+        }
+
         .card:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-xl);
+            transform: translateY(-2px);
         }
 
         /* Grid Layouts */
@@ -944,20 +954,24 @@
             font-size: 0.85rem;
             letter-spacing: 0.08em;
             text-transform: uppercase;
-            color: #D97706;
+            color: var(--accent);
             margin-bottom: 0.35rem;
         }
 
         .insight-card {
             padding: 1.75rem;
-            background: var(--white);
+            background: var(--panel);
             border: 1px solid var(--border);
-            box-shadow: var(--shadow-sm);
+            box-shadow: 0 20px 40px rgba(0,0,0,.35);
             border-radius: 16px;
         }
 
+        .insight-card h4 {
+            color: var(--white);
+        }
+
         .insight-card strong {
-            color: #D97706;
+            color: var(--accent);
             font-weight: 600;
         }
 
@@ -985,7 +999,7 @@
 
         .phase-card span {
             font-size: 0.85rem;
-            color: #D97706;
+            color: var(--accent);
             text-transform: uppercase;
         }
 
@@ -3195,7 +3209,7 @@
         <div class="container">
             <div class="footer-grid">
                 <div>
-                    <div class="logo" style="color: #D97706; margin-bottom: 1rem;">
+                    <div class="logo" style="margin-bottom: 1rem;">
                         <span class="logo-icon">🏏</span>
                         Cricket26.com
                     </div>
