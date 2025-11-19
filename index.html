@@ -398,7 +398,7 @@
             font-size: 1.0625rem;
             font-weight: 600;
             text-align: center;
-            border-radius: 8px;
+            border-radius: 999px;
             border: none;
             cursor: pointer;
             transition: var(--transition);
@@ -429,17 +429,6 @@
             background: rgba(255, 255, 255, 0.1);
             border-color: var(--white);
             color: var(--white);
-        }
-
-        .hero .btn-secondary {
-            background: var(--white);
-            border-color: rgba(3, 28, 56, 0.25);
-            box-shadow: var(--shadow-sm);
-            color: var(--navy-blue);
-        }
-
-        .hero .btn-secondary:hover {
-            border-color: var(--navy-blue);
         }
 
         /* Header/Navigation */
@@ -526,37 +515,22 @@
             min-height: 90vh;
             display: flex;
             align-items: center;
-            background: linear-gradient(165deg, var(--hero-bg-top) 0%, #0b3d2e 45%, var(--hero-bg-bottom) 100%);
+            background: radial-gradient(circle at 20% -10%, rgba(255,255,255,.08), transparent 45%),
+                        radial-gradient(circle at 80% 0%, rgba(251,192,45,.4), transparent 40%),
+                        #050a15;
             color: var(--hero-text);
             position: relative;
             overflow: hidden;
-            border-bottom: 1px solid rgba(10, 164, 90, 0.15);
+            padding: 120px 20px 100px;
+            text-align: left;
         }
 
         .hero::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><path d="M0 300L50 280C100 260 200 220 300 200C400 180 500 180 600 200C700 220 800 260 900 280C1000 300 1100 300 1150 300L1200 300L1200 0L1150 0C1100 0 1000 0 900 0C800 0 700 0 600 0C500 0 400 0 300 0C200 0 100 0 50 0L0 0Z" fill="rgba(10,164,90,0.12)"/></svg>');
-            background-size: cover;
-            background-position: top;
-            opacity: 0.5;
-            pointer-events: none;
+            display: none;
         }
 
         .hero::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: radial-gradient(ellipse at top right, rgba(10, 164, 90, 0.15) 0%, transparent 50%),
-                        radial-gradient(ellipse at bottom left, rgba(255, 180, 88, 0.08) 0%, transparent 50%);
-            pointer-events: none;
+            display: none;
         }
 
         .hero-content {
@@ -565,35 +539,41 @@
         }
 
         .badge {
-            display: inline-block;
-            padding: 0.5rem 1rem;
-            background: #FFF4E0;
-            color: #8A4B00;
-            border-radius: 20px;
-            font-size: 0.875rem;
+            display: inline-flex;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(255,255,255,.08);
+            color: var(--text);
+            font-size: 0.75rem;
             font-weight: 600;
+            letter-spacing: 0.2em;
             margin-bottom: 1.5rem;
-            border: 1px solid #F2C078;
+            border: none;
+            text-transform: uppercase;
         }
 
         .hero-title {
-            color: var(--hero-text);
+            color: var(--white);
             margin-bottom: 1.5rem;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 42px;
+            line-height: 1.2;
         }
 
         .highlight {
             display: block;
-            color: var(--cricket-green);
+            color: var(--accent);
             font-weight: 700;
-            font-size: 0.6em;
+            font-size: 0.75em;
             margin-top: 0.5rem;
         }
 
         .hero-subtitle {
             font-size: 1.25rem;
             margin-bottom: 2.5rem;
-            color: var(--hero-text-muted);
-            max-width: 600px;
+            color: rgba(255,255,255,.85);
+            max-width: 720px;
+            line-height: 1.6;
         }
 
         .hero-cta {
@@ -605,14 +585,9 @@
 
         .hero-stats {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 1.5rem;
             margin-top: 3rem;
-            padding: 1.5rem;
-            background: var(--white);
-            border-radius: 16px;
-            border: 1px solid rgba(3, 28, 56, 0.08);
-            box-shadow: var(--shadow-md);
         }
 
         .stat {

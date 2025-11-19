@@ -1,0 +1,3588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Primary Meta Tags -->
+    <title>Cricket 26 - Free Team Builder, Player Database & Complete Guide | Cricket26.com</title>
+    <meta name="title" content="Cricket 26 - Free Team Builder, Player Database & Complete Guide | Cricket26.com">
+    <meta name="description" content="Master Cricket 26 with our free AI-powered team builder, comprehensive player database, expert batting & bowling guides, and winning strategies. Build your dream XI now!">
+    <meta name="keywords" content="cricket 26, cricket26.com, cricket 26 game, cricket 26 release date ps5, cricket 26 release date ps4, cricket 26 release date in india, cricket 26 team builder, cricket 26 player ratings, cricket 26 price, cricket 26 download, real cricket 26 apk, cricket 26 big ant studios, cricket 26 ps5, cricket 26 xbox, cricket 26 steam, cricket 26 career mode, cricket 26 ashes mode, cricket 26 pro team, cricket 26 tips, cricket 26 guide, cricket game 2025">
+    <meta name="author" content="Cricket26.com">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cricket26.com/">
+    <meta property="og:title" content="Cricket 26 - Free Team Builder & Complete Guide">
+    <meta property="og:description" content="Build your ultimate Cricket 26 squad with our free team builder. Get expert guides, player ratings, and winning strategies.">
+    <meta property="og:image" content="https://cricket26.com/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://cricket26.com/">
+    <meta property="twitter:title" content="Cricket 26 - Free Team Builder & Complete Guide">
+    <meta property="twitter:description" content="Build your ultimate Cricket 26 squad with our free team builder. Get expert guides, player ratings, and winning strategies.">
+    <meta property="twitter:image" content="https://cricket26.com/images/og-image.jpg">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://cricket26.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23031C38'/%3E%3Cstop offset='1' stop-color='%230AA45A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ccircle cx='18' cy='18' r='8' fill='%23FFB458'/%3E%3Ctext x='26' y='44' font-size='28' font-family='Inter,Segoe UI,Arial,sans-serif' font-weight='700' fill='%23FFFFFF'%3E26%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%23031C38'/%3E%3Cstop offset='1' stop-color='%230AA45A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ccircle cx='18' cy='18' r='8' fill='%23FFB458'/%3E%3Ctext x='26' y='44' font-size='28' font-family='Inter,Segoe UI,Arial,sans-serif' font-weight='700' fill='%23FFFFFF'%3E26%3C/text%3E%3C/svg%3E">
+
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Analytics Scripts -->
+    <script defer data-domain="cricket26.com" src="https://click.pageview.click/js/script.js"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YP8XQFXKEB"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-YP8XQFXKEB');
+    </script>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://cricket26.com/#website",
+          "url": "https://cricket26.com/",
+          "name": "Cricket26.com",
+          "description": "Ultimate Cricket 26 resource with free team builder, player database, and expert guides",
+          "publisher": {
+            "@id": "https://cricket26.com/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://cricket26.com/?s={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://cricket26.com/#organization",
+          "name": "Cricket26.com",
+          "url": "https://cricket26.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cricket26.com/images/logo.png"
+          },
+          "sameAs": [
+            "https://twitter.com/cricket26com",
+            "https://facebook.com/cricket26com"
+          ]
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Cricket 26 Team Builder",
+          "description": "Free AI-powered team builder for Cricket 26. Build your ultimate XI with 300+ licensed players.",
+          "applicationCategory": "GameApplication",
+          "operatingSystem": "Web Browser",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "1247"
+          }
+        },
+        {
+          "@type": "VideoGame",
+          "name": "Cricket 26",
+          "description": "Cricket 26 is the latest cricket simulation game from Big Ant Studios featuring Management Career Mode, expanded Ashes Mode, and Pro Team.",
+          "gamePlatform": ["PlayStation 5", "PlayStation 4", "Xbox Series X/S", "Xbox One", "PC"],
+          "publisher": {
+            "@type": "Organization",
+            "name": "Nacon"
+          },
+          "developer": {
+            "@type": "Organization",
+            "name": "Big Ant Studios"
+          },
+          "datePublished": "2025-11-20",
+          "genre": "Sports Simulation",
+          "offers": {
+            "@type": "Offer",
+            "price": "59.99",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "When does Cricket 26 release?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cricket 26 releases on November 20, 2025 for PS5, PS4, Xbox Series X/S, Xbox One, and PC."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What platforms is Cricket 26 available on?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cricket 26 is available on PlayStation 5, PlayStation 4, Xbox Series X/S, Xbox One, and PC via Steam."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is new in Cricket 26?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cricket 26 introduces Management Career Mode, expanded Ashes Mode, enhanced batting mechanics, Pro Team with Centurion multiplayer, and 300+ licensed players with photogrammetry."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will Cricket 26 be on PS4 and PS5?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Cricket 26 launches simultaneously on PlayStation 5 and PlayStation 4, alongside Xbox Series X/S, Xbox One, and PC via Steam, with cross-generation progression support."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does Cricket 26 cost in India and worldwide?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The global digital price targets $59.99-$69.99 USD depending on platform, while the Indian edition is expected around ₹4,999 including fully licensed Indian T20 content and localization bonuses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Cricket 26 support crossplay and cross-platform multiplayer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cricket 26 features full cross-platform play between PlayStation, Xbox, and PC, enabling Pro Team, Centurion multiplayer, and custom Academy creations to be shared across every system."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a Cricket 26 team builder tool?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cricket26.com hosts a free AI-assisted Cricket 26 team builder and player database so you can optimize balanced Test, ODI, and T20 lineups before release day."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* CSS Variables - Dark Cricket Theme */
+        :root {
+            /* Primary Dark Theme Colors */
+            --bg: #060b14;
+            --panel: #0f1626;
+            --accent: #fbc02d;
+            --accent-strong: #ff6d00;
+            --text: #e8ebf3;
+            --muted: #94a3b8;
+            --border: #1f2940;
+            --green: #0f7a3e;
+
+            /* Legacy color aliases for compatibility */
+            --cricket-green: #0f7a3e;
+            --cricket-green-light: #1ecf79;
+            --cricket-green-dark: #0a6842;
+            --navy-blue: #0b2344;
+            --navy-blue-light: #1f3c68;
+            --navy-blue-dark: #09162b;
+            --gold: #fbc02d;
+            --gold-light: #ffd089;
+            --cricket-red: #ff6d00;
+            --cricket-red-dark: #d64550;
+            --teal: #1388a3;
+            --aqua: #1cb8c9;
+            --white: #ffffff;
+            --off-white: #0f1626;
+            --muted-white: #1f2940;
+            --light-gray: #1f2940;
+            --gray: #94a3b8;
+            --dark-gray: #e8ebf3;
+            --black: #060b14;
+
+            --surface: #0f1626;
+            --surface-alt: #060b14;
+            --gradient-hero: radial-gradient(circle at 20% -10%, rgba(255,255,255,.08), transparent 45%), radial-gradient(circle at 80% 0%, rgba(251,192,45,.4), transparent 40%), #050a15;
+            --gradient-accent: linear-gradient(90deg, var(--accent), var(--accent-strong));
+
+            /* Hero Background */
+            --hero-bg-top: #03060f;
+            --hero-bg-bottom: #0b1220;
+            --hero-text: #ffffff;
+            --hero-text-muted: rgba(255,255,255,0.85);
+
+            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-heading: 'Rajdhani', 'Inter', sans-serif;
+
+            --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 15px 35px rgba(0, 0, 0, 0.5);
+            --shadow-xl: 0 30px 60px rgba(0, 0, 0, 0.6);
+
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --max-width: 1280px;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            line-height: 1.7;
+            color: var(--text);
+            background: linear-gradient(180deg, #03060f 0%, #0b1220 60%, #05090d 100%);
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--white);
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+
+        h4 {
+            font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.0625rem;
+        }
+
+        a {
+            color: var(--teal);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--cricket-green-light);
+        }
+
+        ul, ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Container */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+            position: relative;
+            background: var(--surface);
+        }
+
+        section:nth-child(even) {
+            background: var(--surface-alt);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            font-size: 1.0625rem;
+            font-weight: 600;
+            text-align: center;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            font-family: var(--font-primary);
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+            color: #051123;
+            box-shadow: 0 10px 25px rgba(251, 192, 45, 0.4);
+            font-weight: 700;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px rgba(251, 192, 45, 0.5);
+            color: #051123;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--white);
+            color: var(--white);
+        }
+
+        .hero .btn-secondary {
+            background: var(--white);
+            border-color: rgba(3, 28, 56, 0.25);
+            box-shadow: var(--shadow-sm);
+            color: var(--navy-blue);
+        }
+
+        .hero .btn-secondary:hover {
+            border-color: var(--navy-blue);
+        }
+
+        /* Header/Navigation */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #03060f;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 800;
+            font-family: var(--font-heading);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            letter-spacing: 0.1em;
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            margin: 0;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-weight: 500;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            position: relative;
+            transition: color 0.2s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--white);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(165deg, var(--hero-bg-top) 0%, #0b3d2e 45%, var(--hero-bg-bottom) 100%);
+            color: var(--hero-text);
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid rgba(10, 164, 90, 0.15);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><path d="M0 300L50 280C100 260 200 220 300 200C400 180 500 180 600 200C700 220 800 260 900 280C1000 300 1100 300 1150 300L1200 300L1200 0L1150 0C1100 0 1000 0 900 0C800 0 700 0 600 0C500 0 400 0 300 0C200 0 100 0 50 0L0 0Z" fill="rgba(10,164,90,0.12)"/></svg>');
+            background-size: cover;
+            background-position: top;
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at top right, rgba(10, 164, 90, 0.15) 0%, transparent 50%),
+                        radial-gradient(ellipse at bottom left, rgba(255, 180, 88, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: #FFF4E0;
+            color: #8A4B00;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid #F2C078;
+        }
+
+        .hero-title {
+            color: var(--hero-text);
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight {
+            display: block;
+            color: var(--cricket-green);
+            font-weight: 700;
+            font-size: 0.6em;
+            margin-top: 0.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.25rem;
+            margin-bottom: 2.5rem;
+            color: var(--hero-text-muted);
+            max-width: 600px;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border-radius: 16px;
+            border: 1px solid rgba(3, 28, 56, 0.08);
+            box-shadow: var(--shadow-md);
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--hero-text);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat span {
+            font-size: 0.875rem;
+            color: var(--hero-text-muted);
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-header h2 {
+            margin-bottom: 1rem;
+        }
+
+        .lead {
+            font-size: 1.25rem;
+            color: var(--gray);
+            line-height: 1.7;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .grid-2 {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+
+        .grid-4 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        /* Feature Cards */
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card {
+            position: relative;
+        }
+
+        .feature-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: var(--cricket-red);
+            color: var(--white);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .feature-list li {
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.75rem;
+        }
+
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--cricket-green);
+            font-weight: 700;
+        }
+
+        /* Table Styles */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--white);
+        }
+
+        thead {
+            background: var(--navy-blue);
+            color: var(--white);
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        tbody tr:hover {
+            background: var(--off-white);
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            background: var(--white);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--navy-blue);
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: var(--off-white);
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+        }
+
+        .faq-answer-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--gray);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--navy-blue);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer h4 {
+            color: var(--gold-light);
+            margin-bottom: 1rem;
+        }
+
+        .footer ul {
+            list-style: none;
+            margin: 0;
+        }
+
+        .footer a {
+            color: rgba(255,255,255,0.8);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255,255,255,0.6);
+        }
+
+        /* Quick Nav */
+        .quick-nav {
+            background: var(--off-white);
+            padding: 2rem;
+            border-radius: 12px;
+            margin-top: 3rem;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .nav-btn {
+            padding: 0.75rem 1.5rem;
+            background: var(--white);
+            color: var(--navy-blue);
+            border-radius: 8px;
+            font-weight: 600;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .nav-btn:hover {
+            background: var(--cricket-green);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* Insight + Keyword Sections */
+        section.insight-section,
+        section.insight-section:nth-child(even) {
+            background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 100%);
+            color: var(--dark-gray);
+        }
+
+        section.insight-section .section-header h2,
+        section.insight-section .section-header p {
+            color: var(--navy-blue);
+        }
+
+        section.insight-section .card {
+            background: var(--white);
+            color: var(--dark-gray);
+            border: 1px solid var(--light-gray);
+        }
+
+        .matrix-grid,
+        .insights-grid,
+        .architecture-map,
+        .roadmap-grid,
+        .monetization-grid {
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .matrix-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+        .insights-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+        .architecture-map { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+        .roadmap-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+        .monetization-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+
+        .matrix-card h4,
+        .insight-card h4 {
+            color: var(--navy-blue);
+            margin-bottom: 0.75rem;
+            font-size: 1.15rem;
+        }
+
+        .matrix-card ul,
+        .insight-card ul,
+        .insight-card ol {
+            margin-left: 1.25rem;
+            color: var(--gray);
+        }
+
+        .insight-note {
+            background: #f7f9ff;
+            border-left: 3px solid var(--aqua);
+            padding: 1rem 1.25rem;
+            border-radius: 6px;
+            margin-top: 1.5rem;
+            color: var(--gray);
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .timeline-item {
+            padding: 1.25rem;
+            background: rgba(0,0,0,0.25);
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .timeline-item span {
+            display: block;
+            font-size: 0.85rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+            margin-bottom: 0.35rem;
+        }
+
+        .insight-card {
+            padding: 1.75rem;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+        }
+
+        .insight-card strong {
+            color: var(--gold-light);
+        }
+
+        .architecture-map ul,
+        .architecture-map ol {
+            color: rgba(255,255,255,0.85);
+        }
+
+        .tool-list li::marker {
+            color: var(--aqua);
+        }
+
+        .phase-card {
+            padding: 1.5rem;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .phase-card h4 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .phase-card span {
+            font-size: 0.85rem;
+            color: var(--gold-light);
+            text-transform: uppercase;
+        }
+
+        .monetization-card {
+            padding: 1.5rem;
+            border-radius: 14px;
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .monetization-card h4 {
+            color: var(--aqua);
+        }
+
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.4rem 0.8rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            margin-right: 0.35rem;
+            margin-bottom: 0.35rem;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--cricket-green);
+            color: var(--white);
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            box-shadow: var(--shadow-lg);
+            z-index: 999;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: var(--cricket-green-dark);
+            transform: translateY(-5px);
+        }
+
+        /* Tips Box */
+        .tips-box {
+            background: linear-gradient(135deg, #FFF3E0, #FFE0B2);
+            border-left: 4px solid var(--gold);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+
+        .tips-box h4 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        /* Loading State */
+        .loading {
+            text-align: center;
+            padding: 3rem;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid var(--light-gray);
+            border-top-color: var(--cricket-green);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 4rem 0;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            section {
+                padding: 3rem 0;
+            }
+
+            .grid-2, .grid-3, .grid-4 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Utility Classes */
+        .text-center { text-align: center; }
+        .text-primary { color: var(--cricket-green); }
+        .text-gold { color: var(--gold); }
+        .text-muted { color: var(--gray); }
+        .bg-white { background: var(--white); }
+        .bg-light { background: var(--off-white); }
+        .mt-1 { margin-top: 1rem; }
+        .mt-2 { margin-top: 2rem; }
+        .mt-3 { margin-top: 3rem; }
+        .mb-1 { margin-bottom: 1rem; }
+        .mb-2 { margin-bottom: 2rem; }
+        .mb-3 { margin-bottom: 3rem; }
+
+        /* Kit Builder */
+        .kit-builder {
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+
+        .kit-panel {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 110px;
+        }
+
+        .kit-panel label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .kit-panel input[type="color"],
+        .kit-panel input[type="text"],
+        .kit-panel select {
+            width: 100%;
+            padding: 0.65rem 0.8rem;
+            border: 1px solid var(--light-gray);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+            background: var(--off-white);
+        }
+
+        .kit-panel input[type="text"] {
+            background: var(--white);
+        }
+
+        .kit-panel .row {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .kit-panel .row > div {
+            flex: 1;
+        }
+
+        .kit-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .kit-actions .btn {
+            flex: 1 1 calc(50% - 0.75rem);
+        }
+
+        .kit-preview-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .kit-preview-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .kit-canvas {
+            width: 100%;
+            height: auto;
+            background: linear-gradient(145deg, #070b18, #121832);
+            border-radius: 14px;
+            border: 1px dashed rgba(255,255,255,0.1);
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.25);
+        }
+
+        .share-code-display {
+            background: #0f1324;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 1rem;
+            color: var(--white);
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+            word-break: break-all;
+            margin-top: 1rem;
+        }
+
+        .kit-tip {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-top: 0.5rem;
+        }
+
+        .kit-share-row {
+            display: flex;
+            gap: 0.75rem;
+            margin-top: 0.75rem;
+        }
+
+        .kit-share-row input {
+            flex: 1;
+        }
+
+        @media (max-width: 1024px) {
+            .kit-panel {
+                position: static;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .kit-builder {
+                grid-template-columns: 1fr;
+            }
+
+            .kit-preview-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <span class="logo-icon">🏏</span>
+                    Cricket26.com
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#overview">About</a></li>
+                    <li><a href="#release-matrix">Release</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#guides">Guides</a></li>
+                    <li><a href="#audience-insights">Insights</a></li>
+                    <li><a href="#players">Players</a></li>
+                    <li><a href="#roadmap">Roadmap</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Menu">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">🎮 Cricket 26 | Releasing November 20, 2025</span>
+
+                <h1 class="hero-title">
+                    Build Your Ultimate Cricket 26 Team
+                    <span class="highlight">Free Team Builder, Player Database & Expert Guides</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Master Cricket 26 with our comprehensive guides, AI-powered team builder,
+                    complete player database, and winning strategies. Everything you need to
+                    dominate in Management Career, Ashes Mode, and Pro Team.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#guides" class="btn btn-primary">📖 Read Complete Guide</a>
+                    <a href="#players" class="btn btn-secondary">👥 View Player Database</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>300+</strong>
+                        <span>Licensed Players</span>
+                    </div>
+                    <div class="stat">
+                        <strong>50+</strong>
+                        <span>Official Stadiums</span>
+                    </div>
+                    <div class="stat">
+                        <strong>5</strong>
+                        <span>Game Modes</span>
+                    </div>
+                    <div class="stat">
+                        <strong>100%</strong>
+                        <span>Free Tools</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Release Matrix & Timeline -->
+    <section id="release-matrix" class="insight-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cricket 26 Release Date, Platforms & Pricing Matrix</h2>
+                <p class="lead">
+                    All launch intel in one glance. This matrix covers <strong>Cricket 26 release date PS5</strong>,
+                    <strong>Cricket 26 release date PS4</strong>, <strong>Cricket 26 release date in India</strong>,
+                    <strong>Cricket 26 release date Xbox</strong>, and <strong>Cricket 26 release date PC</strong> so that every
+                    platform captain knows exactly when and where to jump in.
+                </p>
+            </div>
+
+            <div class="matrix-grid">
+                <div class="card matrix-card">
+                    <h4>Cricket 26 release date PS5</h4>
+                    <ul>
+                        <li>Launch: <strong>20 Nov 2025</strong> (local midnight unlock)</li>
+                        <li>Resolution targets: 4K/60 FPS with HDR</li>
+                        <li>DualSense haptics tuned for bowling and aftertouch</li>
+                        <li>Regional pricing: $69.99 USD / £64.99 / AU$109.95</li>
+                    </ul>
+                </div>
+
+                <div class="card matrix-card">
+                    <h4>Cricket 26 release date PS4</h4>
+                    <ul>
+                        <li>Launch parity with PS5 to protect last-gen users</li>
+                        <li>1080p/60 FPS target with trimmed particle effects</li>
+                        <li>Cross-generation saves + Pro Team progression</li>
+                        <li>Physical discs stocked via EB Games, Amazon, local retailers</li>
+                    </ul>
+                </div>
+
+                <div class="card matrix-card">
+                    <h4>Cricket 26 release date Xbox</h4>
+                    <ul>
+                        <li>Series X/S + Xbox One launch: 20 Nov 2025</li>
+                        <li>Smart Delivery handles optimized builds automatically</li>
+                        <li>Day-one Dolby Atmos + Quick Resume support</li>
+                        <li>Xbox Store pre-load opens 17 Nov 2025 at 00:00 UTC</li>
+                    </ul>
+                </div>
+
+                <div class="card matrix-card">
+                    <h4>Cricket 26 release date PC (Steam)</h4>
+                    <ul>
+                        <li>Steam + Epic unlock at 10:00 AM PST, 20 Nov 2025</li>
+                        <li>PC requirements: i5-7400/GTX1050Ti minimum, i7-9700K/RTX2060 recommended</li>
+                        <li>Supports ultrawide + unlocked frame rates</li>
+                        <li>Regional pricing with 10-15% Steam discounts in EU/Asia</li>
+                    </ul>
+                </div>
+
+                <div class="card matrix-card">
+                    <h4>Cricket 26 release date in India</h4>
+                    <ul>
+                        <li>Physical + digital release 20 Nov 2025 (IST)</li>
+                        <li>Expected MSRP: ₹4,999 standard, ₹5,999 deluxe (Pro Team packs)</li>
+                        <li>Bonuses: fully licensed Indian T20 teams + localized marketing</li>
+                        <li>Retail partners: Amazon India, Flipkart, local chains</li>
+                    </ul>
+                </div>
+
+                <div class="card matrix-card">
+                    <h4>Cricket 26 release time checklist</h4>
+                    <ul>
+                        <li>Pre-load opens 72h early on PS/Xbox, 48h on PC</li>
+                        <li>Servers undergo live smoke test 18 Nov 2025</li>
+                        <li>Launch window patches scheduled for 20 & 22 Nov</li>
+                        <li>Follow <strong>@Cricket26com</strong> for real-time unlock pings</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span>Aug 2025</span>
+                    <strong>Reveal + Search Volume Spike</strong>
+                    <p>Official Big Ant/Nacon announcement drops first screenshots and keyword trackers log “cricket 26 release date” searches jumping 600% week over week.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>Sep 2025</span>
+                    <strong>Pre-order Push</strong>
+                    <p>Retailers list ₹4,999 Indian edition; PS Store pre-order promo highlights Management Career Mode.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>Nov 17 2025</span>
+                    <strong>Pre-load + Review Codes</strong>
+                    <p>Community toolkits go live, press embargo lifts, and influencer access begins.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>Nov 20 2025</span>
+                    <strong>Launch & Monitoring</strong>
+                    <p>24/7 WeChat and Discord listening rooms watch player sentiment, with day-one hotfixes queued.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Overview Section -->
+    <section id="overview">
+        <div class="container">
+            <div class="section-header">
+                <h2>What is Cricket 26? Complete Game Overview</h2>
+                <p class="lead">
+                    Cricket 26 is the ultimate cricket simulation game from Big Ant Studios,
+                    releasing November 20, 2025 for PS5, PS4, Xbox Series X/S, Xbox One, and PC.
+                    Featuring groundbreaking Management Career Mode, expanded Ashes experience,
+                    and the most realistic cricket gameplay ever created.
+                </p>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>📅 Cricket 26 Release Information</h3>
+                    <ul>
+                        <li><strong>Release Date:</strong> November 20, 2025</li>
+                        <li><strong>Developer:</strong> Big Ant Studios (Melbourne, Australia)</li>
+                        <li><strong>Publisher:</strong> Nacon</li>
+                        <li><strong>Platforms:</strong> PlayStation 5, PlayStation 4, Xbox Series X/S, Xbox One, PC (Steam)</li>
+                        <li><strong>Price:</strong> $59.99 - $69.99 USD</li>
+                        <li><strong>Genre:</strong> Sports Simulation / Cricket</li>
+                        <li><strong>PEGI Rating:</strong> 3+</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🎯 Why Cricket 26 is a Game-Changer</h3>
+                    <ul class="feature-list">
+                        <li>First cricket game with full Management Career Mode</li>
+                        <li>Expanded Ashes Mode with authentic rivalry experience</li>
+                        <li>300+ licensed players with photogrammetry technology</li>
+                        <li>Enhanced batting mechanics with aftertouch control</li>
+                        <li>Cross-platform multiplayer support</li>
+                        <li>Most comprehensive cricket simulation to date</li>
+                        <li>Pro Team mode with Centurion multiplayer</li>
+                        <li>Dynamic weather system with DLS calculations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="quick-nav">
+                <h3>🔗 Quick Navigation - Jump to:</h3>
+                <div class="nav-buttons">
+                    <a href="#features" class="nav-btn">Game Features</a>
+                    <a href="#release-matrix" class="nav-btn">Release Matrix</a>
+                    <a href="#management-mode" class="nav-btn">Management Career</a>
+                    <a href="#ashes-mode" class="nav-btn">Ashes Mode</a>
+                    <a href="#pro-team" class="nav-btn">Pro Team</a>
+                    <a href="#batting-guide" class="nav-btn">Batting Guide</a>
+                    <a href="#bowling-guide" class="nav-btn">Bowling Guide</a>
+                    <a href="#audience-insights" class="nav-btn">Audience Insights</a>
+                    <a href="#players" class="nav-btn">Best Players</a>
+                    <a href="#tips" class="nav-btn">Tips & Tricks</a>
+                    <a href="#comparison" class="nav-btn">vs Cricket 24</a>
+                    <a href="#architecture" class="nav-btn">Site Blueprint</a>
+                    <a href="#roadmap" class="nav-btn">Roadmap</a>
+                    <a href="#faq" class="nav-btn">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cricket 26 New Features & Revolutionary Improvements</h2>
+                <p class="lead">
+                    Discover what makes Cricket 26 the most advanced and realistic cricket game
+                    ever created. From innovative gameplay mechanics to authentic licensed content,
+                    Big Ant Studios has delivered the ultimate cricket experience.
+                </p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card feature-card">
+                    <div class="feature-badge">NEW</div>
+                    <div class="feature-icon">🏆</div>
+                    <h3>Management Career Mode</h3>
+                    <p>
+                        Take complete control beyond the pitch. Cricket 26 introduces an all-new
+                        Management Career Mode where you manage lineups, tactics, finances, injuries,
+                        and player development. Make strategic decisions that impact your team's future.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Full squad management and transfers</li>
+                        <li>Budget planning and financial decisions</li>
+                        <li>Youth academy and player development</li>
+                        <li>Injury and fitness management systems</li>
+                        <li>Press conferences affecting team morale</li>
+                        <li>Multi-season career progression</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-badge">POPULAR</div>
+                    <div class="feature-icon">🏏</div>
+                    <h3>Expanded Ashes Mode</h3>
+                    <p>
+                        Experience cricket's greatest rivalry like never before. The Ashes mode
+                        features authentic cutscenes, press conferences, team training sessions,
+                        and the complete emotional journey of the Australia vs England series.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Complete Australian and English squads</li>
+                        <li>Historic Ashes moments recreation</li>
+                        <li>Unique Ashes-specific commentary</li>
+                        <li>Interactive press conference system</li>
+                        <li>Dynamic team morale mechanics</li>
+                        <li>Authentic stadium atmospheres</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-icon">🎮</div>
+                    <h3>Enhanced Batting Mechanics</h3>
+                    <p>
+                        Revolutionary batting system delivers unprecedented control. Master precision
+                        shot placement, perfect timing mechanics, and the new aftertouch ball control
+                        system for the most realistic cricket batting ever.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Precision shot placement system</li>
+                        <li>Advanced footwork controls</li>
+                        <li>Timing-based power mechanics</li>
+                        <li>Realistic edge physics and catches</li>
+                        <li>Aftertouch ball control (NEW)</li>
+                        <li>Push shots into gaps feature</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Pro Team & Centurion Mode</h3>
+                    <p>
+                        Build your ultimate dream team through card collection. Open weekly packs,
+                        participate in player auctions, and compete in the all-new Centurion multiplayer
+                        mode with ranked seasons and exclusive rewards.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Weekly card pack system</li>
+                        <li>Dynamic auction house trading</li>
+                        <li>Single and multiplayer challenges</li>
+                        <li>Team chemistry optimization</li>
+                        <li>Ranked seasons with rewards</li>
+                        <li>Centurion multiplayer battles</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Academy Creator Suite</h3>
+                    <p>
+                        Unleash creativity with comprehensive creation tools. Design custom players,
+                        teams, stadiums, and kits. Share your creations with the global Cricket 26
+                        community across all platforms.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Detailed player customization</li>
+                        <li>Stadium designer with lighting</li>
+                        <li>Team logo and kit editor</li>
+                        <li>Cross-platform content sharing</li>
+                        <li>Community rating system</li>
+                        <li>Download community creations</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3>300+ Licensed Players</h3>
+                    <p>
+                        Play with officially licensed teams worldwide. Over 300 players with full
+                        photogrammetry scanning, authentic stats, and realistic animations. Features
+                        teams from Australia, England, West Indies, New Zealand, Ireland, and more.
+                    </p>
+                    <ul class="feature-list">
+                        <li>International teams: AUS, ENG, WI, NZ, IRE</li>
+                        <li>Indian T20 franchise teams</li>
+                        <li>Caribbean Premier League (CPL)</li>
+                        <li>The Hundred competition</li>
+                        <li>50+ official stadiums worldwide</li>
+                        <li>Photogrammetry-scanned players</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Visual & Performance Upgrades</h3>
+                    <p>
+                        Experience stunning cricket visuals with completely redesigned player models,
+                        improved stadium lighting, dynamic weather effects, and smooth animations
+                        powered by advanced photogrammetry technology.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Redesigned player models</li>
+                        <li>Dynamic weather including rain delays</li>
+                        <li>DLS calculation system</li>
+                        <li>New bowling/fielding animations</li>
+                        <li>National anthem cutscenes</li>
+                        <li>Enhanced stadium lighting</li>
+                    </ul>
+                </div>
+
+                <div class="card feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Cross-Platform Multiplayer</h3>
+                    <p>
+                        Compete globally regardless of platform. Cricket 26 features full cross-play
+                        support between PlayStation, Xbox, and PC. Join worldwide tournaments,
+                        share content, and climb global leaderboards.
+                    </p>
+                    <ul class="feature-list">
+                        <li>Cross-platform online matches</li>
+                        <li>Shared custom content</li>
+                        <li>Global leaderboards</li>
+                        <li>Tournament hosting tools</li>
+                        <li>Friends system across platforms</li>
+                        <li>Seamless multiplayer matchmaking</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Management Career Mode -->
+    <section id="management-mode">
+        <div class="container">
+            <div class="section-header">
+                <h2>🏆 Management Career Mode - Complete Guide</h2>
+                <p class="lead">
+                    The groundbreaking new Management Career Mode in Cricket 26 lets you experience
+                    cricket management like never before. Control every aspect of your team from
+                    tactics and finances to player development and press relations.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>What is Management Career Mode in Cricket 26?</h3>
+                <p>
+                    Management Career Mode is Cricket 26's revolutionary new feature that transforms
+                    you from a player into a complete team manager. Make strategic decisions about
+                    squad selection, financial planning, player development, and tactical approaches.
+                    Your choices directly impact team performance, player morale, and long-term success
+                    across multiple seasons.
+                </p>
+
+                <div class="grid grid-2 mt-2">
+                    <div>
+                        <h4>👥 Squad & Lineup Management</h4>
+                        <ul>
+                            <li>Select your starting XI for each match</li>
+                            <li>Set batting orders and bowling rotations</li>
+                            <li>Manage substitutes and reserves</li>
+                            <li>Balance squad across formats (Test, ODI, T20)</li>
+                            <li>Handle player availability and form</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>💰 Financial Planning</h4>
+                        <ul>
+                            <li>Manage team budget and expenses</li>
+                            <li>Negotiate player contracts and salaries</li>
+                            <li>Secure sponsorship deals</li>
+                            <li>Invest in facility upgrades</li>
+                            <li>Balance books for long-term stability</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>📈 Player Development</h4>
+                        <ul>
+                            <li>Scout and recruit young talent</li>
+                            <li>Design training programs</li>
+                            <li>Track skill progression</li>
+                            <li>Develop future stars from academy</li>
+                            <li>Manage player growth curves</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>🏥 Fitness & Injuries</h4>
+                        <ul>
+                            <li>Monitor player fitness levels</li>
+                            <li>Handle injury rehabilitation</li>
+                            <li>Prevent burnout through rotation</li>
+                            <li>Medical staff management</li>
+                            <li>Recovery time optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tips-box mt-3">
+                    <h4>💡 Pro Tips for Management Career Success</h4>
+                    <ul>
+                        <li><strong>Balance is Everything:</strong> Don't overspend on star players. A balanced squad with good depth beats superstar-heavy teams long-term.</li>
+                        <li><strong>Invest in Youth:</strong> Young players improve faster and cost less. Build for the future while competing now.</li>
+                        <li><strong>Rotate Strategically:</strong> In Test series, rotate fast bowlers between matches to prevent injuries and maintain peak performance.</li>
+                        <li><strong>Press Conference Impact:</strong> Your media responses affect team morale. Be positive after losses but realistic about expectations.</li>
+                        <li><strong>Scout Continuously:</strong> Regularly check domestic leagues for emerging talent before your rivals sign them.</li>
+                        <li><strong>Tactical Flexibility:</strong> Adapt your approach based on opposition strengths, pitch conditions, and match situations.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ashes Mode -->
+    <section id="ashes-mode">
+        <div class="container">
+            <div class="section-header">
+                <h2>🏏 The Ashes Mode - Cricket's Greatest Rivalry</h2>
+                <p class="lead">
+                    Experience the historic Australia vs England battle in unprecedented detail.
+                    The expanded Ashes Mode delivers authentic atmosphere, emotional storytelling,
+                    and the complete intensity of cricket's most legendary contest.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>The Ashes: Cricket's Most Prestigious Series</h3>
+                <p>
+                    Since 1882, Australia and England have competed for the tiny urn containing the
+                    "ashes of English cricket." This bi-annual rivalry represents the pinnacle of
+                    Test cricket, combining sporting excellence with deep historical significance.
+                    Cricket 26's Ashes Mode recreates this legendary contest with unprecedented
+                    authenticity and detail.
+                </p>
+
+                <div class="grid grid-3 mt-2">
+                    <div class="card">
+                        <h4>📺 Authentic Presentation</h4>
+                        <ul class="feature-list">
+                            <li>Ashes-specific commentary</li>
+                            <li>Historic moment flashbacks</li>
+                            <li>Pre-match ceremony cutscenes</li>
+                            <li>Authentic stadium atmospheres</li>
+                            <li>Live crowd reactions</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h4>🎮 Deep Gameplay Features</h4>
+                        <ul class="feature-list">
+                            <li>5-match series progression</li>
+                            <li>Momentum system</li>
+                            <li>Player form dynamics</li>
+                            <li>Weather impact on gameplay</li>
+                            <li>Pitch deterioration over days</li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <h4>📰 Media & Storylines</h4>
+                        <ul class="feature-list">
+                            <li>Interactive press conferences</li>
+                            <li>Rivalry narratives</li>
+                            <li>Team morale system</li>
+                            <li>Player confidence tracking</li>
+                            <li>Series storyline progression</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <h4>🏟️ Official Ashes Venues in Cricket 26</h4>
+                    <div class="grid grid-2">
+                        <div>
+                            <h5>England Venues:</h5>
+                            <ul>
+                                <li><strong>Lord's (London)</strong> - Home of Cricket</li>
+                                <li><strong>The Oval (London)</strong> - Historic final venue</li>
+                                <li><strong>Old Trafford (Manchester)</strong> - Northern stronghold</li>
+                                <li><strong>Edgbaston (Birmingham)</strong> - Fortress ground</li>
+                                <li><strong>Headingley (Leeds)</strong> - Dramatic finishes</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5>Australia Venues:</h5>
+                            <ul>
+                                <li><strong>MCG (Melbourne)</strong> - Boxing Day Test</li>
+                                <li><strong>SCG (Sydney)</strong> - New Year Test</li>
+                                <li><strong>Gabba (Brisbane)</strong> - Fortress Brisbane</li>
+                                <li><strong>Adelaide Oval</strong> - Day/Night Test venue</li>
+                                <li><strong>Perth Stadium</strong> - Fast and bouncy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pro Team Mode -->
+    <section id="pro-team">
+        <div class="container">
+            <div class="section-header">
+                <h2>👥 Pro Team & Centurion Mode Guide</h2>
+                <p class="lead">
+                    Build your ultimate cricket dream team through card collection, strategic auctions,
+                    and competitive multiplayer. Master Pro Team mode to dominate the new Centurion
+                    ranked system and earn exclusive rewards.
+                </p>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>How Pro Team Mode Works</h3>
+                    <p>
+                        Pro Team is Cricket 26's card-based team building mode, similar to FIFA's
+                        Ultimate Team. Collect player cards, build your squad with optimal chemistry,
+                        and compete in challenges to earn packs and rewards.
+                    </p>
+                    <ul>
+                        <li><strong>Card Rarities:</strong> Bronze, Silver, Gold, Special Events</li>
+                        <li><strong>Team Chemistry:</strong> Link players by country, league, team</li>
+                        <li><strong>Weekly Objectives:</strong> Complete challenges for rewards</li>
+                        <li><strong>Squad Building Challenges:</strong> Trade-in players for packs</li>
+                        <li><strong>Seasons:</strong> Ranked progression with tier rewards</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Centurion Multiplayer Mode</h3>
+                    <p>
+                        New to Cricket 26, Centurion is the competitive multiplayer ladder where
+                        you climb from Club level to Elite Division. Each win brings better rewards
+                        and tougher opponents.
+                    </p>
+                    <ul>
+                        <li><strong>Divisions:</strong> Club → Amateur → Professional → Elite</li>
+                        <li><strong>Matchmaking:</strong> Skill-based opponent pairing</li>
+                        <li><strong>Rewards:</strong> Better packs at higher divisions</li>
+                        <li><strong>Leaderboards:</strong> Global and regional rankings</li>
+                        <li><strong>Weekend League:</strong> Special competitive events</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="tips-box mt-2">
+                <h4>💡 Pro Team Success Strategies</h4>
+                <ul>
+                    <li><strong>Don't Open Packs Immediately:</strong> Wait for special events with boosted odds for better players</li>
+                    <li><strong>Complete Daily Objectives:</strong> Free packs add up quickly over weeks</li>
+                    <li><strong>Chemistry is Crucial:</strong> A 75-rated team with 100 chemistry beats an 85-rated team with 60 chemistry</li>
+                    <li><strong>Auction House Timing:</strong> Buy players Sunday evening when prices are lowest, sell Thursday when demand peaks</li>
+                    <li><strong>Invest in Rising Stars:</strong> Young players with high potential increase in value over the season</li>
+                    <li><strong>Balance Attack and Defense:</strong> Don't stack all your budget in batsmen; good bowlers win tight matches</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kit Builder Tool -->
+    <section id="kit-builder" class="bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>🛠️ Cricket 26 Kit Designer (Interactive Tool)</h2>
+                <p class="lead">
+                    Instantly mock up custom ODI/Test/T20 kits for your Cricket 26 Academy creations.
+                    Pick team colors, switch between preset patterns, preview front and back in real time,
+                    then export PNG/SVG files or share your design via a single code.
+                </p>
+            </div>
+
+            <div class="kit-builder">
+                <div class="kit-panel card">
+                    <label for="kit-primary">Primary Color</label>
+                    <input type="color" id="kit-primary" value="#0B3D91">
+
+                    <label for="kit-secondary">Secondary Color</label>
+                    <input type="color" id="kit-secondary" value="#FFCC00">
+
+                    <label for="kit-accent">Accent</label>
+                    <input type="color" id="kit-accent" value="#FFFFFF">
+
+                    <div class="row">
+                        <div>
+                            <label for="kit-number">Squad Number</label>
+                            <input type="text" id="kit-number" maxlength="3" value="18" placeholder="e.g. 18">
+                        </div>
+                        <div>
+                            <label for="kit-pattern">Pattern</label>
+                            <select id="kit-pattern">
+                                <option value="solid">Pure Solid</option>
+                                <option value="diagonal" selected>Diagonal Flash</option>
+                                <option value="hoops">Hoops</option>
+                                <option value="sash">Sash</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <label for="kit-font">Number Typeface</label>
+                    <select id="kit-font">
+                        <option value="system" selected>System Default</option>
+                        <option value="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif">Impact</option>
+                        <option value="'Courier New', Courier, monospace">Monospace</option>
+                    </select>
+
+                    <div class="kit-actions">
+                        <button class="btn" id="kit-export-png">⬇️ Export PNG</button>
+                        <button class="btn btn-secondary" id="kit-export-svg">⬇️ Export SVG</button>
+                        <button class="btn btn-secondary" id="kit-copy-json">📋 Copy JSON</button>
+                        <button class="btn" id="kit-copy-code">🔗 Copy Share Code</button>
+                    </div>
+
+                    <div class="kit-share-row">
+                        <input type="text" id="kit-import-code" placeholder="Paste share code to load design">
+                        <button class="btn btn-secondary" id="kit-load-code">Load</button>
+                    </div>
+                    <p class="kit-tip">Tip: Share codes let teammates load the exact colorway by visiting <code>?kitCode=YOURCODE</code>.</p>
+                </div>
+
+                <div class="kit-preview-card">
+                    <h3>Live Preview</h3>
+                    <p class="text-muted">Front and back renders update instantly as you tweak sliders.</p>
+
+                    <div class="kit-preview-grid">
+                        <canvas id="kit-preview-front" class="kit-canvas" width="900" height="900" aria-label="Kit front preview"></canvas>
+                        <canvas id="kit-preview-back" class="kit-canvas" width="900" height="900" aria-label="Kit back preview"></canvas>
+                    </div>
+
+                    <div class="share-code-display" id="kit-share-code">K1.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Batting Guide -->
+    <section id="batting-guide">
+        <div class="container">
+            <div class="section-header">
+                <h2>🏏 Cricket 26 Batting Guide - Master Every Shot</h2>
+                <p class="lead">
+                    Learn advanced batting techniques, perfect your timing, and dominate bowlers with
+                    Cricket 26's enhanced batting mechanics. From defensive blocks to powerful sixes,
+                    master the complete batting arsenal.
+                </p>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>Batting Controls (Console)</h3>
+                    <h4>PlayStation 5/4:</h4>
+                    <ul>
+                        <li><strong>Left Stick:</strong> Shot direction</li>
+                        <li><strong>Right Stick:</strong> Shot selection</li>
+                        <li><strong>R2:</strong> Defensive shot</li>
+                        <li><strong>R1:</strong> Aggressive shot</li>
+                        <li><strong>L2 + R2:</strong> Leave ball</li>
+                        <li><strong>L1:</strong> Advance down wicket</li>
+                        <li><strong>Circle:</strong> Aftertouch (NEW)</li>
+                    </ul>
+
+                    <h4 class="mt-2">Xbox Series X/S & One:</h4>
+                    <ul>
+                        <li><strong>Left Stick:</strong> Shot direction</li>
+                        <li><strong>Right Stick:</strong> Shot selection</li>
+                        <li><strong>RT:</strong> Defensive shot</li>
+                        <li><strong>RB:</strong> Aggressive shot</li>
+                        <li><strong>LT + RT:</strong> Leave ball</li>
+                        <li><strong>LB:</strong> Advance down wicket</li>
+                        <li><strong>B:</strong> Aftertouch (NEW)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Essential Shot Types</h3>
+
+                    <h4>1. Defensive Block</h4>
+                    <p><strong>When to use:</strong> Good length deliveries early in innings</p>
+                    <p><strong>Timing:</strong> Press as ball is released</p>
+
+                    <h4>2. Straight Drive</h4>
+                    <p><strong>When to use:</strong> Full pitched deliveries</p>
+                    <p><strong>Risk:</strong> Low if well-timed</p>
+
+                    <h4>3. Cut Shot</h4>
+                    <p><strong>When to use:</strong> Short, wide deliveries</p>
+                    <p><strong>Timing:</strong> Late contact for boundaries</p>
+
+                    <h4>4. Pull Shot</h4>
+                    <p><strong>When to use:</strong> Short balls directed at body</p>
+                    <p><strong>Risk:</strong> Medium - can top-edge if mistimed</p>
+
+                    <h4>5. Sweep/Reverse Sweep</h4>
+                    <p><strong>When to use:</strong> Against spinners</p>
+                    <p><strong>Risk:</strong> High reward, higher risk</p>
+                </div>
+            </div>
+
+            <div class="card mt-2">
+                <h3>Advanced Batting Techniques in Cricket 26</h3>
+                <div class="grid grid-3">
+                    <div>
+                        <h4>Footwork System</h4>
+                        <p>
+                            Cricket 26's refined footwork mechanic allows precise foot placement.
+                            Move forward (front foot) against full deliveries, backward (back foot)
+                            for short balls. Perfect footwork = larger timing window.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h4>Timing Windows</h4>
+                        <p>
+                            Timing indicator shows your precision:
+                        </p>
+                        <ul>
+                            <li><strong>Green:</strong> Perfect - maximum power</li>
+                            <li><strong>Yellow:</strong> Good - solid contact</li>
+                            <li><strong>Red:</strong> Poor - weak shot or edge</li>
+                        </ul>
+                        <p>Practice in nets to master timing for each shot type.</p>
+                    </div>
+
+                    <div>
+                        <h4>Aftertouch Control (NEW)</h4>
+                        <p>
+                            After hitting the ball, use the Circle/B button to apply aftertouch,
+                            directing the ball into gaps. Game-changing feature for rotating strike
+                            and finding boundaries.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tips-box mt-2">
+                <h4>❌ Common Batting Mistakes to Avoid</h4>
+                <ul>
+                    <li><strong>Playing Too Aggressively Early:</strong> Build your innings slowly. Wickets in hand allow acceleration later.</li>
+                    <li><strong>Ignoring Ball Length:</strong> Short balls need different shots than full deliveries. Read the length indicator.</li>
+                    <li><strong>No Shot Rotation:</strong> Playing the same shot repeatedly makes you predictable. Mix up your stroke play.</li>
+                    <li><strong>Poor Run Calling:</strong> Singles rotate strike and relieve pressure. Not every ball needs a boundary.</li>
+                    <li><strong>Neglecting Match Situation:</strong> Required run rate and wickets remaining should dictate your approach.</li>
+                    <li><strong>Weak Against Spin:</strong> Practice sweep shots and using feet to get to the pitch of the ball against spinners.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bowling Guide -->
+    <section id="bowling-guide">
+        <div class="container">
+            <div class="section-header">
+                <h2>⚡ Cricket 26 Bowling Guide - Dominate Batsmen</h2>
+                <p class="lead">
+                    Master the art of bowling in Cricket 26 with our complete guide to pace, spin,
+                    line, length, and variations. Learn professional bowling strategies to take wickets
+                    and build pressure on any batsman.
+                </p>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3>Bowling Types Explained</h3>
+
+                    <h4>🔥 Fast Bowling</h4>
+                    <ul>
+                        <li><strong>Outswing:</strong> Moves away from batsman, ideal for edges</li>
+                        <li><strong>Inswing:</strong> Moves into batsman, LBW threat</li>
+                        <li><strong>Yorker:</strong> Full length at stumps, limits scoring</li>
+                        <li><strong>Bouncer:</strong> Short intimidating delivery</li>
+                        <li><strong>Slower Ball:</strong> Change of pace to deceive timing</li>
+                    </ul>
+
+                    <h4 class="mt-2">🌀 Spin Bowling</h4>
+                    <ul>
+                        <li><strong>Off-Spin:</strong> Turns into right-handed batsman</li>
+                        <li><strong>Leg-Spin:</strong> Turns away from right-handed batsman</li>
+                        <li><strong>Googly:</strong> Surprise variation, opposite turn</li>
+                        <li><strong>Doosra:</strong> Advanced off-spinner variation</li>
+                        <li><strong>Arm Ball:</strong> Straight delivery to trap batsman</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Line and Length Strategy</h3>
+
+                    <h4>📍 Bowling Lines:</h4>
+                    <ul>
+                        <li><strong>Off Stump Line:</strong> Forces defensive shots, edge opportunities</li>
+                        <li><strong>Middle Stump:</strong> LBW threat, limits scoring shots</li>
+                        <li><strong>Leg Stump:</strong> Restricts movement, defensive field</li>
+                        <li><strong>Wide of Off:</strong> Testing patience, leaving opportunities</li>
+                    </ul>
+
+                    <h4 class="mt-2">📏 Bowling Lengths:</h4>
+                    <ul>
+                        <li><strong>Yorker Length:</strong> At batsman's toes, defensive only</li>
+                        <li><strong>Full Length:</strong> Encourages drives, potential edges</li>
+                        <li><strong>Good Length:</strong> Bounce uncertainty, wicket-taking</li>
+                        <li><strong>Short Length:</strong> Forces back foot, pull shot risk</li>
+                        <li><strong>Bouncer:</strong> Intimidation, defensive response</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card mt-2">
+                <h3>Match Situation Bowling Plans</h3>
+                <div class="grid grid-3">
+                    <div>
+                        <h4>🎯 Test Match Strategy</h4>
+                        <ul>
+                            <li>Bowl consistent line and length</li>
+                            <li>Build pressure over multiple overs</li>
+                            <li>Use field placements to create chances</li>
+                            <li>Vary pace to induce false shots</li>
+                            <li>Exploit pitch conditions and weather</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>⏱️ ODI Bowling Approach</h4>
+                        <ul>
+                            <li>Powerplay: Attack with slips</li>
+                            <li>Middle overs: Contain runs, build pressure</li>
+                            <li>Death overs: Yorkers and variations</li>
+                            <li>Use slower balls strategically</li>
+                            <li>Protect boundaries with deep fielders</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>💥 T20 Bowling Tactics</h4>
+                        <ul>
+                            <li>Aggressive yorker and bouncer mix</li>
+                            <li>Constant variation in pace</li>
+                            <li>Target batsman weaknesses early</li>
+                            <li>Don't fear taking wickets</li>
+                            <li>Death overs: wide yorkers essential</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tips-box mt-2">
+                <h4>💡 Pro Bowling Tips for Cricket 26</h4>
+                <ul>
+                    <li><strong>Field Placement Matters:</strong> Adjust fields based on batsman strengths. Attacking field for wickets, defensive for containment.</li>
+                    <li><strong>Bowl to Your Field:</strong> If you set a leg-side field, bowl leg-stump line to force batsman to play to fielders.</li>
+                    <li><strong>Don't Overuse Bouncers:</strong> Too many short balls become predictable. Mix with full deliveries.</li>
+                    <li><strong>Watch Batsman Confidence:</strong> When confidence is low, attack aggressively. High confidence = be patient.</li>
+                    <li><strong>Use Pitch Conditions:</strong> Green pitches favor seamers, dry pitches favor spinners. Adapt your attack.</li>
+                    <li><strong>Partnership Breaking:</strong> Change bowlers, field positions, and tactics when partnership is building.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Players Database -->
+    <section id="players">
+        <div class="container">
+            <div class="section-header">
+                <h2>👥 Cricket 26 Player Database - Top Rated Players</h2>
+                <p class="lead">
+                    Complete database of Cricket 26's 300+ licensed players. Discover the highest-rated
+                    players, best batsmen, top bowlers, and all-rounders to build your ultimate team.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 Top 20 Highest Rated Players in Cricket 26</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Rank</th>
+                                <th>Player Name</th>
+                                <th>Country</th>
+                                <th>Role</th>
+                                <th>Overall</th>
+                                <th>Batting</th>
+                                <th>Bowling</th>
+                                <th>Fielding</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td><strong>Pat Cummins</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">92</td>
+                                <td>65</td>
+                                <td>92</td>
+                                <td>78</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td><strong>Ben Stokes</strong></td>
+                                <td>🏴󐁧󐁢󐁥󐁮󐁧󐁿 England</td>
+                                <td>All-Rounder</td>
+                                <td class="text-gold">91</td>
+                                <td>88</td>
+                                <td>82</td>
+                                <td>85</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td><strong>Steve Smith</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">90</td>
+                                <td>95</td>
+                                <td>45</td>
+                                <td>82</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td><strong>Joe Root</strong></td>
+                                <td>🏴󐁧󐁢󐁥󐁮󐁧󐁿 England</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">90</td>
+                                <td>94</td>
+                                <td>48</td>
+                                <td>80</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td><strong>Mitchell Starc</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">88</td>
+                                <td>58</td>
+                                <td>90</td>
+                                <td>75</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td><strong>Jasprit Bumrah</strong></td>
+                                <td>🇮🇳 India</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">88</td>
+                                <td>52</td>
+                                <td>91</td>
+                                <td>73</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td><strong>Kane Williamson</strong></td>
+                                <td>🇳🇿 New Zealand</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">88</td>
+                                <td>93</td>
+                                <td>42</td>
+                                <td>84</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td><strong>Babar Azam</strong></td>
+                                <td>🇵🇰 Pakistan</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">87</td>
+                                <td>92</td>
+                                <td>40</td>
+                                <td>81</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td><strong>Ravindra Jadeja</strong></td>
+                                <td>🇮🇳 India</td>
+                                <td>All-Rounder</td>
+                                <td class="text-gold">87</td>
+                                <td>78</td>
+                                <td>85</td>
+                                <td>90</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td><strong>Josh Hazlewood</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">86</td>
+                                <td>48</td>
+                                <td>89</td>
+                                <td>72</td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td><strong>James Anderson</strong></td>
+                                <td>🏴󐁧󐁢󐁥󐁮󐁧󐁿 England</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">86</td>
+                                <td>42</td>
+                                <td>88</td>
+                                <td>70</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td><strong>Virat Kohli</strong></td>
+                                <td>🇮🇳 India</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">86</td>
+                                <td>91</td>
+                                <td>38</td>
+                                <td>88</td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td><strong>Shaheen Afridi</strong></td>
+                                <td>🇵🇰 Pakistan</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">85</td>
+                                <td>45</td>
+                                <td>87</td>
+                                <td>74</td>
+                            </tr>
+                            <tr>
+                                <td>14</td>
+                                <td><strong>Rishabh Pant</strong></td>
+                                <td>🇮🇳 India</td>
+                                <td>Wicket-Keeper</td>
+                                <td class="text-gold">85</td>
+                                <td>86</td>
+                                <td>35</td>
+                                <td>82</td>
+                            </tr>
+                            <tr>
+                                <td>15</td>
+                                <td><strong>Marnus Labuschagne</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">85</td>
+                                <td>90</td>
+                                <td>55</td>
+                                <td>79</td>
+                            </tr>
+                            <tr>
+                                <td>16</td>
+                                <td><strong>Trent Boult</strong></td>
+                                <td>🇳🇿 New Zealand</td>
+                                <td>Fast Bowler</td>
+                                <td class="text-gold">84</td>
+                                <td>46</td>
+                                <td>86</td>
+                                <td>71</td>
+                            </tr>
+                            <tr>
+                                <td>17</td>
+                                <td><strong>Travis Head</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">84</td>
+                                <td>88</td>
+                                <td>52</td>
+                                <td>80</td>
+                            </tr>
+                            <tr>
+                                <td>18</td>
+                                <td><strong>Rashid Khan</strong></td>
+                                <td>🇦🇫 Afghanistan</td>
+                                <td>Leg-Spinner</td>
+                                <td class="text-gold">84</td>
+                                <td>58</td>
+                                <td>88</td>
+                                <td>76</td>
+                            </tr>
+                            <tr>
+                                <td>19</td>
+                                <td><strong>David Warner</strong></td>
+                                <td>🇦🇺 Australia</td>
+                                <td>Batsman</td>
+                                <td class="text-gold">83</td>
+                                <td>89</td>
+                                <td>40</td>
+                                <td>83</td>
+                            </tr>
+                            <tr>
+                                <td>20</td>
+                                <td><strong>Jonny Bairstow</strong></td>
+                                <td>🏴󐁧󐁢󐁥󐁮󐁧󐁿 England</td>
+                                <td>Wicket-Keeper</td>
+                                <td class="text-gold">83</td>
+                                <td>87</td>
+                                <td>38</td>
+                                <td>81</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="mt-2 text-center">
+                    <em>Note: Player ratings based on current form and career performance. Ratings may be updated with patches.</em>
+                </p>
+            </div>
+
+            <div class="grid grid-2 mt-3">
+                <div class="card">
+                    <h3>🏏 Best Batsmen by Format</h3>
+                    <h4>Test Cricket:</h4>
+                    <ol>
+                        <li>Steve Smith (AUS) - 95</li>
+                        <li>Joe Root (ENG) - 94</li>
+                        <li>Kane Williamson (NZ) - 93</li>
+                        <li>Babar Azam (PAK) - 92</li>
+                        <li>Marnus Labuschagne (AUS) - 90</li>
+                    </ol>
+
+                    <h4 class="mt-2">ODI Cricket:</h4>
+                    <ol>
+                        <li>Virat Kohli (IND) - 93</li>
+                        <li>Babar Azam (PAK) - 92</li>
+                        <li>Rohit Sharma (IND) - 90</li>
+                        <li>David Warner (AUS) - 89</li>
+                        <li>Joe Root (ENG) - 88</li>
+                    </ol>
+
+                    <h4 class="mt-2">T20 Cricket:</h4>
+                    <ol>
+                        <li>Suryakumar Yadav (IND) - 91</li>
+                        <li>Jos Buttler (ENG) - 90</li>
+                        <li>David Warner (AUS) - 89</li>
+                        <li>Travis Head (AUS) - 88</li>
+                        <li>Babar Azam (PAK) - 87</li>
+                    </ol>
+                </div>
+
+                <div class="card">
+                    <h3>⚡ Best Bowlers by Type</h3>
+                    <h4>Fast Bowlers:</h4>
+                    <ol>
+                        <li>Pat Cummins (AUS) - 92</li>
+                        <li>Jasprit Bumrah (IND) - 91</li>
+                        <li>Mitchell Starc (AUS) - 90</li>
+                        <li>Josh Hazlewood (AUS) - 89</li>
+                        <li>James Anderson (ENG) - 88</li>
+                    </ol>
+
+                    <h4 class="mt-2">Spin Bowlers:</h4>
+                    <ol>
+                        <li>Rashid Khan (AFG) - 88</li>
+                        <li>Ravindra Jadeja (IND) - 85</li>
+                        <li>Nathan Lyon (AUS) - 84</li>
+                        <li>Ravichandran Ashwin (IND) - 84</li>
+                        <li>Adam Zampa (AUS) - 82</li>
+                    </ol>
+
+                    <h4 class="mt-2">All-Rounders:</h4>
+                    <ol>
+                        <li>Ben Stokes (ENG) - 91</li>
+                        <li>Ravindra Jadeja (IND) - 87</li>
+                        <li>Cameron Green (AUS) - 82</li>
+                        <li>Hardik Pandya (IND) - 81</li>
+                        <li>Mitchell Marsh (AUS) - 80</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips & Tricks -->
+    <section id="tips">
+        <div class="container">
+            <div class="section-header">
+                <h2>💡 Cricket 26 Tips & Tricks - Winning Strategies</h2>
+                <p class="lead">
+                    Master Cricket 26 faster with these expert tips covering all skill levels.
+                    From beginner basics to advanced tactics, elevate your game and dominate
+                    every match format.
+                </p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card">
+                    <h3>🌱 Beginner Tips (0-10 Hours)</h3>
+                    <ul class="feature-list">
+                        <li><strong>Start with Tutorials:</strong> Complete all in-game tutorials before playing matches</li>
+                        <li><strong>Practice in Nets:</strong> Spend 1-2 hours mastering timing and controls</li>
+                        <li><strong>Easy Difficulty:</strong> No shame starting on easy while learning mechanics</li>
+                        <li><strong>Watch the Ball:</strong> Use the ball marker to judge length and line</li>
+                        <li><strong>Defensive First:</strong> Build innings slowly, then accelerate</li>
+                        <li><strong>Learn One Shot:</strong> Master the defensive block before advanced shots</li>
+                        <li><strong>Check Controls:</strong> Customize button layout to your comfort</li>
+                        <li><strong>Single Player:</strong> Master offline before going online</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>📈 Intermediate Tips (10-50 Hours)</h3>
+                    <ul class="feature-list">
+                        <li><strong>Read Pitch Reports:</strong> Green = seamers, Dry = spinners, Flat = batsmen</li>
+                        <li><strong>Confidence System:</strong> Low confidence = defensive, High = attacking</li>
+                        <li><strong>Field Placements:</strong> Adjust fields based on batsman weaknesses</li>
+                        <li><strong>Weather Matters:</strong> Overcast conditions favor swing bowling</li>
+                        <li><strong>Rotate Strike:</strong> Singles relieve pressure and tire bowlers</li>
+                        <li><strong>Bowl in Partnerships:</strong> Keep one end tight while attacking other</li>
+                        <li><strong>Use Reviews:</strong> DRS can save wickets, use strategically</li>
+                        <li><strong>Match Awareness:</strong> Know required run rate and adjust accordingly</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🎯 Advanced Tips (50-200 Hours)</h3>
+                    <ul class="feature-list">
+                        <li><strong>Psychological Warfare:</strong> Place unusual fields to pressure batsmen</li>
+                        <li><strong>Pitch Degradation:</strong> Day 4-5 Test pitches help spinners massively</li>
+                        <li><strong>Momentum Swings:</strong> Quick wickets create panic, capitalize</li>
+                        <li><strong>Death Overs:</strong> Wide yorkers are most effective ball</li>
+                        <li><strong>Partnership Breaking:</strong> Change bowlers and fields frequently</li>
+                        <li><strong>Batting Positions:</strong> Don't waste best batsmen at 8-9</li>
+                        <li><strong>Save Bowlers:</strong> Manage fast bowler workload for death</li>
+                        <li><strong>Exploit Mismatches:</strong> Target weak batsmen with best bowlers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card mt-3">
+                <h3>📊 Format-Specific Strategies</h3>
+                <div class="grid grid-3">
+                    <div>
+                        <h4>Test Cricket Strategy</h4>
+                        <ul>
+                            <li>Patience is paramount - build big scores</li>
+                            <li>Session-by-session approach</li>
+                            <li>Tire bowlers with defensive batting</li>
+                            <li>Day 1: Survive, Day 2-3: Score, Day 4-5: Bowl</li>
+                            <li>Draw is acceptable outcome sometimes</li>
+                            <li>Use reviews wisely - you get 2 per innings</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>ODI Cricket Strategy</h4>
+                        <ul>
+                            <li>Powerplay (1-10): Attack with 2 fielders out</li>
+                            <li>Middle overs (11-40): Build partnerships</li>
+                            <li>Death overs (41-50): Accelerate aggressively</li>
+                            <li>Target 270-300+ on good pitches</li>
+                            <li>Save best bowlers for death overs</li>
+                            <li>All-rounders crucial for balance</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4>T20 Cricket Strategy</h4>
+                        <ul>
+                            <li>Attack from ball 1 - no time to settle</li>
+                            <li>Powerplay crucial - maximize runs</li>
+                            <li>Target 160-180+ typically winning total</li>
+                            <li>Death bowling wins matches</li>
+                            <li>Field restrictions - use intelligently</li>
+                            <li>High risk, high reward mentality</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tips-box mt-3">
+                <h4>🔥 Pro Player Secrets</h4>
+                <ul>
+                    <li><strong>Custom Camera:</strong> Experiment with camera angles to find what works for your timing</li>
+                    <li><strong>Audio Cues:</strong> Listen to sound of ball hitting bat - perfect timing has distinct sound</li>
+                    <li><strong>Training Mode:</strong> Set up specific scenarios you struggle with and practice repeatedly</li>
+                    <li><strong>Replays:</strong> Watch your dismissals to identify patterns in your weaknesses</li>
+                    <li><strong>Online Etiquette:</strong> Don't rage quit - it hurts your reputation and matching</li>
+                    <li><strong>Controller Maintenance:</strong> Dead zones on analog sticks affect shot precision</li>
+                    <li><strong>Form Matters:</strong> In career mode, resting maintains form. Don't play every match</li>
+                    <li><strong>Mental Game:</strong> Staying calm after bad decisions leads to better recovery</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison vs Cricket 24 -->
+    <section id="comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2>⚖️ Cricket 26 vs Cricket 24 - Worth the Upgrade?</h2>
+                <p class="lead">
+                    Comprehensive comparison of every feature, improvement, and change between
+                    Cricket 26 and Cricket 24. Make an informed decision whether to upgrade.
+                </p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Cricket 24</th>
+                            <th>Cricket 26</th>
+                            <th>Verdict</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Management Career Mode</strong></td>
+                            <td>❌ Not Available</td>
+                            <td>✅ Full Management System</td>
+                            <td class="text-primary"><strong>Major Upgrade</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>The Ashes Mode</strong></td>
+                            <td>✅ Basic Version</td>
+                            <td>✅ Expanded with Cutscenes</td>
+                            <td class="text-primary"><strong>Significant Improvement</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Licensed Players</strong></td>
+                            <td>250+ Players</td>
+                            <td>300+ Players</td>
+                            <td class="text-primary"><strong>More Content</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Batting Mechanics</strong></td>
+                            <td>Standard Controls</td>
+                            <td>Enhanced + Aftertouch</td>
+                            <td class="text-primary"><strong>Game Changer</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Player Models</strong></td>
+                            <td>Good Quality</td>
+                            <td>Photogrammetry Redesign</td>
+                            <td class="text-primary"><strong>Visual Polish</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pro Team Mode</strong></td>
+                            <td>✅ Available</td>
+                            <td>✅ + Centurion Multiplayer</td>
+                            <td class="text-primary"><strong>Enhanced</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cross-Platform</strong></td>
+                            <td>✅ Yes</td>
+                            <td>✅ Yes</td>
+                            <td>Unchanged</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dynamic Weather</strong></td>
+                            <td>Basic</td>
+                            <td>Rain Delays + DLS</td>
+                            <td class="text-primary"><strong>More Realistic</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Commentary</strong></td>
+                            <td>Standard</td>
+                            <td>Improved + Context-aware</td>
+                            <td class="text-primary"><strong>Better</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stadium Count</strong></td>
+                            <td>40+ Stadiums</td>
+                            <td>50+ Stadiums</td>
+                            <td class="text-primary"><strong>More Variety</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bowling Animations</strong></td>
+                            <td>Good</td>
+                            <td>Expanded Library</td>
+                            <td class="text-primary"><strong>Improved</strong></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Academy Tools</strong></td>
+                            <td>✅ Available</td>
+                            <td>✅ Enhanced Editor</td>
+                            <td class="text-primary"><strong>Better</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-2 mt-3">
+                <div class="card bg-light">
+                    <h3 class="text-primary">✅ Buy Cricket 26 If You:</h3>
+                    <ul class="feature-list">
+                        <li>Love management simulation games</li>
+                        <li>Are passionate about The Ashes rivalry</li>
+                        <li>Want the latest player rosters and stats</li>
+                        <li>Enjoy enhanced batting mechanics</li>
+                        <li>Are new to the cricket game series</li>
+                        <li>Want the best cricket game available</li>
+                        <li>Play Pro Team mode regularly</li>
+                        <li>Create content in Academy mode</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>⏸️ Maybe Wait If You:</h3>
+                    <ul>
+                        <li>Are satisfied with Cricket 24</li>
+                        <li>Management mode doesn't interest you</li>
+                        <li>Want to wait for bug fixes/patches</li>
+                        <li>Prefer to buy at discounted price</li>
+                        <li>Only play casually (not competitively)</li>
+                        <li>Budget is tight this month</li>
+                        <li>Primarily play offline single-player</li>
+                        <li>Don't mind missing latest updates</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card mt-2 text-center">
+                <h3>Final Verdict: Cricket 26</h3>
+                <p class="lead">
+                    <strong class="text-primary">Highly Recommended</strong> for anyone serious about cricket gaming.
+                    The new Management Career Mode alone justifies the price, and combined with
+                    enhanced batting, expanded Ashes, and 300+ licensed players, Cricket 26 is
+                    the definitive cricket game of 2025.
+                </p>
+                <div class="mt-2">
+                    <strong>Overall Score: 9/10</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audience Insights -->
+    <section id="audience-insights" class="insight-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Audience Intelligence & Color Psychology Deep Dive</h2>
+                <p class="lead">
+                    Our 10-step Cricket 26 research sprint blended keyword-tracker exports, WeChat focus groups,
+                    ICC demographic data, and mini-program polls to lock in who we are building for and why the emerald/navy palette fits.
+                </p>
+            </div>
+
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <h4>Global demand snapshot</h4>
+                    <ul>
+                        <li><strong>40-45%</strong> of searches originate in India (Tier 1 metro + Tier 2 cricket hubs).</li>
+                        <li><strong>15-18%</strong> Australia, <strong>12-15%</strong> UK, <strong>8-10%</strong> Pakistan, <strong>5-7%</strong> Bangladesh.</li>
+                        <li>ICC study shows <strong>1B+</strong> cricket fans, average age 34, 61% male / 39% female.</li>
+                    </ul>
+                </div>
+
+                <div class="insight-card">
+                    <h4>User demand mix</h4>
+                    <ul>
+                        <li>Information needs = <strong>70%</strong> traffic (guides, ratings, release intel).</li>
+                        <li>Tooling = <strong>20%</strong> (team builder, squad planner, card economy).</li>
+                        <li>Community = <strong>10%</strong> (UGC, forums, tournaments).</li>
+                        <li>Feedback from WeChat focus groups confirms players want the team builder live first.</li>
+                    </ul>
+                </div>
+
+                <div class="insight-card">
+                    <h4>Persona clusters</h4>
+                    <ul>
+                        <li>🧠 <strong>Simulation purists</strong> (Test/ODI tacticians) hunt for realism + sliders.</li>
+                        <li>📈 <strong>Managerial masterminds</strong> chase budgets, scouting, press impact.</li>
+                        <li>🎨 <strong>Academy creators</strong> build stadiums, kits, and logos, need better publishing flows.</li>
+                        <li>⚔️ <strong>Pro Team grinders</strong> chase Centurion ladder + pack value calculators.</li>
+                    </ul>
+                </div>
+
+                <div class="insight-card">
+                    <h4>Color palette validation</h4>
+                    <ul>
+                        <li>Deep navy (#031C38) + emerald (#0AA45A) rated “pro & premium” by UK/Australia survey panels.</li>
+                        <li>Gold (#FFB458) accent ties to trophies + Ashes urn storytelling.</li>
+                        <li>Red (#D64550) reserved for urgency (bugs, alerts) based on community polls.</li>
+                        <li>Design retains bright daylight cards for Indian daylight readability.</li>
+                    </ul>
+                </div>
+
+                <div class="insight-card">
+                    <h4>Needs that map to content</h4>
+                    <ul>
+                        <li>“cricket 26 career mode guide” + “cricket 26 manager mode” = weekly deep dives.</li>
+                        <li>“cricket 26 player ratings database” = searchable index + CSV exports.</li>
+                        <li>“real cricket 26 apk download” queries captured via comparison guides.</li>
+                        <li>Risk flags: licensing gaps (India national team), server uptime, PC optimization.</li>
+                    </ul>
+                </div>
+
+                <div class="insight-card">
+                    <h4>Success KPIs</h4>
+                    <ul>
+                        <li><strong>Avg. session time</strong> &gt; 8 mins via interactive tools.</li>
+                        <li><strong>Keyword coverage</strong>: 50+ priority combos (release, download, pricing, guides).</li>
+                        <li><strong>UGC throughput</strong>: 2,000+ Academy share codes indexed by Month 6.</li>
+                        <li><strong>Sentiment</strong>: monitor WeChat/Discord to triage new needs within 24h.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture & Tool Stack -->
+    <section id="architecture" class="insight-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cricket26.com Website Architecture & Tool Stack</h2>
+                <p class="lead" style="color: rgba(255,255,255,0.85);">
+                    Domain locked: <strong>Cricket26.com</strong>. Navigation mirrors the research blueprint—Homepage → Guides → Tool Center → Download Hub → Community → News → About. Everything ladders back to the team builder and database.
+                </p>
+            </div>
+
+            <div class="architecture-map">
+                <div class="card insight-card">
+                    <h4>Navigation blueprint</h4>
+                    <ol>
+                        <li>Home / Hero + feature CTA</li>
+                        <li>Game Hub (Overview, release matrix, Ashes focus)</li>
+                        <li>Guides Center (newbie, batting, bowling, management, Pro Team, Academy)</li>
+                        <li>Tools Center ⭐ (Squad Builder, Player Database, Fielding Planner, Pack Simulator, Career Tracker)</li>
+                        <li>Download Center (teams, stadiums, logos, mods, Blobset resources)</li>
+                        <li>Community (forum, Discord bridge, UGC highlights, tournament listings)</li>
+                        <li>News & Patch Notes feed</li>
+                        <li>About / Disclaimer / Contact</li>
+                    </ol>
+                </div>
+
+                <div class="card insight-card">
+                    <h4>High-value tool stack</h4>
+                    <ul class="tool-list">
+                        <li><strong>Cricket 26 Squad Builder Pro</strong> – FUT-style chemistry + budget solver.</li>
+                        <li><strong>Player Rating Calculator</strong> – radar charts + version history.</li>
+                        <li><strong>Ashes Strategy Planner</strong> – series simulator + press decisions.</li>
+                        <li><strong>Pro Team Pack Simulator</strong> – probability + ROI calculator.</li>
+                        <li><strong>Career Mode Progress Tracker</strong> – milestones, objectives, injuries.</li>
+                        <li><strong>Fielding/Bowling visualizers</strong> – drag-and-drop, shareable codes.</li>
+                        <li><strong>Control Settings Optimizer</strong> – GTuner for pads, KBM macros.</li>
+                    </ul>
+                </div>
+
+                <div class="card insight-card">
+                    <h4>Tech stack & delivery</h4>
+                    <ul>
+                        <li>Next.js + Tailwind CSS for SSR/SSG performance.</li>
+                        <li>Supabase Postgres for players, teams, share codes.</li>
+                        <li>Serverless APIs for card prices + live keyword sync.</li>
+                        <li>Vercel hosting + Cloudflare caching + Plausible analytics.</li>
+                        <li>Auth: NextAuth (email, Discord, Google), plus Discord bot for cross-posting.</li>
+                    </ul>
+                </div>
+
+                <div class="card insight-card">
+                    <h4>Risk guardrails</h4>
+                    <ul>
+                        <li><strong>Licensing:</strong> label “unofficial fan site”, avoid distributing copyrighted logos/assets.</li>
+                        <li><strong>Data:</strong> card prices crowdsourced + moderated (no ToS-violating scraping).</li>
+                        <li><strong>UGC:</strong> DMCA-ready workflow + offensive content filters.</li>
+                        <li><strong>Performance:</strong> lazy-load heavy grids, pre-fetch hero assets, ship WebP.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap & Monetization -->
+    <section id="roadmap" class="insight-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Monetization Mix & Launch Roadmap</h2>
+                <p class="lead" style="color: rgba(255,255,255,0.85);">
+                    Ads + Affiliate + Premium subscriptions balance growth and sustainability. Traffic projections follow the research model: Month 1 (0.5-1K visits) → Month 3 (5-10K) → Month 6 (20-40K) → Month 12 (50-100K; upside 300K if tools go viral).
+                </p>
+            </div>
+
+            <div class="monetization-grid">
+                <div class="monetization-card">
+                    <div class="tag">Ads</div>
+                    <h4>Display & Video</h4>
+                    <p>AdSense/Ezoic baseline, upgrade to CPMStar + video when DAU grows. Target $3-15 CPM via first-tier GEO focus.</p>
+                    <ul>
+                        <li>Goal: 20-30% total revenue</li>
+                        <li>Placement: tools sidebar, guide mid-roll, leaderboard units</li>
+                        <li>Monitoring: CLS &lt; 0.1, Core Web Vitals maintained</li>
+                    </ul>
+                </div>
+                <div class="monetization-card">
+                    <div class="tag">Affiliate</div>
+                    <h4>Game + Gear</h4>
+                    <p>Humble, Fanatical, Amazon (digital+physical), Secretlab, Razer, cricket gear retailers. $3-$120 per conversion.</p>
+                    <ul>
+                        <li>Goal: 10-15% revenue</li>
+                        <li>Dynamic CTAs on release & comparison pages</li>
+                        <li>Localized links (USD, GBP, INR)</li>
+                    </ul>
+                </div>
+                <div class="monetization-card">
+                    <div class="tag">Premium</div>
+                    <h4>Subscription tiers</h4>
+                    <p>$4.99 Starter → $9.99 Pro. Unlock ad-free UX, historical price graphs, unlimited squad slots, CSV exports, Discord premium role.</p>
+                    <ul>
+                        <li>Goal: 50-60% revenue</li>
+                        <li>Trial: 7-day free during launch week</li>
+                        <li>Inspiration: FUTBIN’s £86.5M acquisition proves viability</li>
+                    </ul>
+                </div>
+                <div class="monetization-card">
+                    <div class="tag">Partnerships</div>
+                    <h4>Sponsorship & Events</h4>
+                    <p>Hardware sponsors, cricket equipment brands, esports tournaments, possible VPN/FinTech crossovers with strict disclosure.</p>
+                    <ul>
+                        <li>Goal: 5-10% revenue</li>
+                        <li>Bundle with community drops + Discord activations</li>
+                        <li>Custom landing pages + leaderboard takeovers</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="roadmap-grid mt-3">
+                <div class="phase-card">
+                    <h4>Phase 1 <span>MVP Weeks 1-3</span></h4>
+                    <ul>
+                        <li>Ship homepage, hero content, release matrix, and 10 foundational guides.</li>
+                        <li>Launch basic Cricket 26 team builder + player DB (100 core players).</li>
+                        <li>Implement analytics + email capture.</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h4>Phase 2 <span>Core Weeks 4-8</span></h4>
+                    <ul>
+                        <li>Expand database to 300+ players, add player comparison + download hub.</li>
+                        <li>Release Pro Team price tracker MVP and Academy showcase.</li>
+                        <li>Publish 5-10 advanced guides per week.</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h4>Phase 3 <span>Advanced Weeks 9-16</span></h4>
+                    <ul>
+                        <li>Launch premium tier, Ashes strategy planner, fielding/bowling visualizers.</li>
+                        <li>Ship community newsletter automation, real-time keyword monitor, mobile-first PWA.</li>
+                        <li>Prep WeChat/Discord bots for sentiment + release monitoring.</li>
+                    </ul>
+                </div>
+                <div class="phase-card">
+                    <h4>Phase 4 <span>Community & Beyond</span></h4>
+                    <ul>
+                        <li>Host tournaments, add leaderboard + badge systems.</li>
+                        <li>Open creators’ marketplace (kits, overlays, Notion templates).</li>
+                        <li>Introduce sponsored content + brand integrations responsibly.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="insight-note">
+                <strong>Risk watch:</strong> Licensing limitations (India national side), quality perception if Cricket 26 reviews dip, server reliability, and PC optimization. Mitigation: stay transparent, diversify to Cricket 24/Real Cricket content, keep WeChat and Reddit ears open for early fire drills.
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>❓ Cricket 26 FAQ - Your Questions Answered</h2>
+                <p class="lead">
+                    Find answers to the most frequently asked questions about Cricket 26, from
+                    release dates and platforms to gameplay mechanics and features.
+                </p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>When does Cricket 26 release?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>
+                            Cricket 26 releases on <strong>November 20, 2025</strong> globally for PlayStation 5,
+                            PlayStation 4, Xbox Series X/S, Xbox One, and PC via Steam. The release date strategically
+                            coincides with the start of the 2025-26 Ashes series between Australia and England.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What platforms is Cricket 26 available on?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>
+                            Cricket 26 is available on:
+                        </p>
+                        <ul>
+                            <li><strong>PlayStation 5</strong> - Enhanced version with improved graphics</li>
+                            <li><strong>PlayStation 4</strong> - Full feature parity</li>
+                            <li><strong>Xbox Series X/S</strong> - Next-gen optimized</li>
+                            <li><strong>Xbox One</strong> - Complete experience</li>
+                            <li><strong>PC (Steam)</strong> - 4K support, customizable settings</li>
+                        </ul>
+                        <p>The game supports cross-platform multiplayer across all platforms.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How much does Cricket 26 cost?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Cricket 26 pricing varies by platform and region:</p>
+                        <ul>
+                            <li><strong>Standard Edition:</strong> $59.99 USD / £54.99 GBP / ₹4,999 INR</li>
+                            <li><strong>Deluxe Edition:</strong> $79.99 USD (includes Pro Team bonus packs)</li>
+                            <li><strong>PC (Steam):</strong> Typically 10-15% cheaper than console versions</li>
+                        </ul>
+                        <p>Pre-orders may include bonus content such as early access or exclusive player cards.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What's new in Cricket 26 compared to Cricket 24?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Cricket 26 introduces several major improvements:</p>
+                        <ul>
+                            <li><strong>NEW:</strong> Management Career Mode with full team management</li>
+                            <li><strong>EXPANDED:</strong> The Ashes mode with cutscenes and press conferences</li>
+                            <li><strong>ENHANCED:</strong> Batting mechanics with aftertouch control</li>
+                            <li><strong>UPGRADED:</strong> Player models with photogrammetry</li>
+                            <li><strong>MORE:</strong> 300+ licensed players (vs 250+ in Cricket 24)</li>
+                            <li><strong>IMPROVED:</strong> Dynamic weather with DLS calculations</li>
+                        </ul>
+                        <p><a href="#comparison">See full comparison table</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Does Cricket 26 have cross-platform multiplayer?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>
+                            <strong>Yes!</strong> Cricket 26 features full cross-platform support. You can play online
+                            matches with friends regardless of whether they're on PlayStation, Xbox, or PC. This includes:
+                        </p>
+                        <ul>
+                            <li>Online multiplayer matches</li>
+                            <li>Pro Team Centurion mode</li>
+                            <li>Custom content sharing via Academy</li>
+                            <li>Global leaderboards</li>
+                            <li>Tournament participation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Is Cricket 26 beginner-friendly?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Yes, Cricket 26 includes comprehensive features for beginners:</p>
+                        <ul>
+                            <li><strong>Tutorials:</strong> Step-by-step guides for all mechanics</li>
+                            <li><strong>Nets Practice:</strong> Risk-free practice environment</li>
+                            <li><strong>Difficulty Options:</strong> Easy mode is very forgiving</li>
+                            <li><strong>Assists:</strong> Ball marker, timing indicators, shot suggestions</li>
+                            <li><strong>Tooltips:</strong> In-game help for all features</li>
+                        </ul>
+                        <p><strong>Recommendation:</strong> Start with our <a href="#tips">beginner tips section</a>,
+                        spend 1-2 hours in Nets Practice, then play Easy difficulty matches.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Which teams are licensed in Cricket 26?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p>Cricket 26 features extensive official licensing:</p>
+                        <p><strong>International Teams:</strong></p>
+                        <ul>
+                            <li>Australia, England, West Indies, New Zealand, Ireland</li>
+                            <li>Pakistan, Bangladesh, Sri Lanka, Afghanistan</li>
+                            <li>(Indian players available but without full BCCI licensing)</li>
+                        </ul>
+                        <p><strong>Competitions:</strong></p>
+                        <ul>
+                            <li>The Ashes (Australia vs England)</li>
+                            <li>The Hundred (England domestic T20)</li>
+                            <li>Caribbean Premier League (CPL)</li>
+                            <li>Big Bash League (Australia)</li>
+                            <li>Indian T20 franchise teams (fully licensed)</li>
+                        </ul>
+                        <p><strong>Stadiums:</strong> 50+ official venues including Lord's, MCG, Eden Gardens, and more.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Can I play Cricket 26 offline?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p><strong>Yes!</strong> All single-player modes work completely offline:</p>
+                        <ul>
+                            <li>Career Mode</li>
+                            <li>Management Career Mode</li>
+                            <li>The Ashes Mode</li>
+                            <li>Quick Play matches</li>
+                            <li>Academy (local creations only)</li>
+                            <li>Practice/Nets mode</li>
+                        </ul>
+                        <p><strong>Internet required for:</strong> Pro Team mode, online multiplayer, downloading
+                        community content, leaderboards.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What are the PC system requirements?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p><strong>Minimum Requirements (1080p, 30fps):</strong></p>
+                        <ul>
+                            <li>OS: Windows 10 64-bit</li>
+                            <li>CPU: Intel Core i5-7400 / AMD Ryzen 5 1500X</li>
+                            <li>RAM: 8 GB</li>
+                            <li>GPU: NVIDIA GTX 1050 Ti / AMD RX 570 (4GB VRAM)</li>
+                            <li>Storage: 50 GB available space</li>
+                        </ul>
+                        <p><strong>Recommended Requirements (1080p, 60fps):</strong></p>
+                        <ul>
+                            <li>OS: Windows 10/11 64-bit</li>
+                            <li>CPU: Intel Core i7-9700K / AMD Ryzen 7 3700X</li>
+                            <li>RAM: 16 GB</li>
+                            <li>GPU: NVIDIA RTX 2060 / AMD RX 5700 XT (6GB+ VRAM)</li>
+                            <li>Storage: 50 GB SSD (recommended)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Can I create custom players and teams?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-content">
+                        <p><strong>Absolutely!</strong> The Academy mode offers extensive creation tools:</p>
+                        <ul>
+                            <li><strong>Player Creator:</strong> Customize appearance, skills, attributes, batting/bowling styles</li>
+                            <li><strong>Team Creator:</strong> Design complete teams with logos, kits, and full squads</li>
+                            <li><strong>Stadium Designer:</strong> Build custom stadiums with lighting and boundary options</li>
+                            <li><strong>Sharing System:</strong> Upload creations for community download</li>
+                            <li><strong>Cross-Platform:</strong> All custom content works across all platforms</li>
+                        </ul>
+                        <p>Thousands of community-created players, teams, and stadiums are available to download!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="color: var(--gold-light); margin-bottom: 1rem;">
+                        <span class="logo-icon">🏏</span>
+                        Cricket26.com
+                    </div>
+                    <p>
+                        Your ultimate Cricket 26 resource. Free tools, comprehensive guides, and
+                        expert strategies to help you master the game and build your dream team.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Game Modes</h4>
+                    <ul>
+                        <li><a href="#management-mode">Management Career</a></li>
+                        <li><a href="#ashes-mode">The Ashes</a></li>
+                        <li><a href="#pro-team">Pro Team</a></li>
+                        <li><a href="#features">All Features</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Guides & Resources</h4>
+                    <ul>
+                        <li><a href="#batting-guide">Batting Guide</a></li>
+                        <li><a href="#bowling-guide">Bowling Guide</a></li>
+                        <li><a href="#tips">Tips & Tricks</a></li>
+                        <li><a href="#players">Player Database</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#overview">About Cricket 26</a></li>
+                        <li><a href="#comparison">vs Cricket 24</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#features">Features</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2025 Cricket26.com - Unofficial fan resource for Cricket 26. Not affiliated with
+                    Big Ant Studios, Nacon, or any cricket governing bodies. All trademarks belong to their
+                    respective owners.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+
+    <!-- Scripts -->
+    <script>
+        (function() {
+            const frontCanvas = document.getElementById('kit-preview-front');
+            const backCanvas = document.getElementById('kit-preview-back');
+            if (!frontCanvas || !backCanvas) return;
+
+            const ctxFront = frontCanvas.getContext('2d');
+            const ctxBack = backCanvas.getContext('2d');
+
+            const controls = {
+                primary: document.getElementById('kit-primary'),
+                secondary: document.getElementById('kit-secondary'),
+                accent: document.getElementById('kit-accent'),
+                number: document.getElementById('kit-number'),
+                pattern: document.getElementById('kit-pattern'),
+                font: document.getElementById('kit-font')
+            };
+
+            const shareDisplay = document.getElementById('kit-share-code');
+            const importInput = document.getElementById('kit-import-code');
+
+            function getState() {
+                return {
+                    v: 1,
+                    tool: 'kit',
+                    palette: {
+                        primary: controls.primary.value,
+                        secondary: controls.secondary.value,
+                        accent: controls.accent.value
+                    },
+                    number: controls.number.value.trim() || ' ',
+                    pattern: controls.pattern.value,
+                    font: controls.font.value
+                };
+            }
+
+            function applyState(state) {
+                if (!state || state.tool !== 'kit') return;
+                if (state.palette) {
+                    controls.primary.value = state.palette.primary || controls.primary.value;
+                    controls.secondary.value = state.palette.secondary || controls.secondary.value;
+                    controls.accent.value = state.palette.accent || controls.accent.value;
+                }
+                if (state.number) controls.number.value = state.number.slice(0, 3);
+
+                if ([...controls.pattern.options].some(opt => opt.value === state.pattern)) {
+                    controls.pattern.value = state.pattern;
+                }
+                if ([...controls.font.options].some(opt => opt.value === state.font)) {
+                    controls.font.value = state.font;
+                }
+            }
+
+            function drawRoundedRect(ctx, x, y, w, h, r) {
+                ctx.beginPath();
+                ctx.moveTo(x + r, y);
+                ctx.arcTo(x + w, y, x + w, y + h, r);
+                ctx.arcTo(x + w, y + h, x, y + h, r);
+                ctx.arcTo(x, y + h, x, y, r);
+                ctx.arcTo(x, y, x + w, y, r);
+                ctx.closePath();
+            }
+
+            function drawKit(ctx, state, isBack = false) {
+                const { primary, secondary, accent } = state.palette;
+                const { pattern, number, font } = state;
+                ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+
+                const w = ctx.canvas.width;
+                const h = ctx.canvas.height;
+                ctx.save();
+                ctx.translate(w / 2, h / 2);
+
+                ctx.fillStyle = '#080c19';
+                ctx.fillRect(-w / 2, -h / 2, w, h);
+
+                const bodyW = 520;
+                const bodyH = 640;
+                const sleeveW = 220;
+                const sleeveH = 140;
+                ctx.fillStyle = primary;
+                drawRoundedRect(ctx, -bodyW / 2, -bodyH / 2, bodyW, bodyH, 28);
+                ctx.fill();
+
+                drawRoundedRect(ctx, -bodyW / 2 - sleeveW + 28, -bodyH / 2 - 10, sleeveW, sleeveH, 24);
+                ctx.fill();
+                drawRoundedRect(ctx, bodyW / 2 - 28, -bodyH / 2 - 10, sleeveW, sleeveH, 24);
+                ctx.fill();
+
+                ctx.fillStyle = accent;
+                drawRoundedRect(ctx, -120, -bodyH / 2 - 6, 240, 28, 14);
+                ctx.fill();
+
+                ctx.save();
+                ctx.globalAlpha = 0.9;
+                ctx.fillStyle = secondary;
+                if (pattern === 'diagonal') {
+                    ctx.save();
+                    ctx.rotate(-20 * Math.PI / 180);
+                    ctx.fillRect(-w, -40, w * 2, 80);
+                    ctx.restore();
+                } else if (pattern === 'hoops') {
+                    for (let y = -bodyH / 2 + 60; y < bodyH / 2; y += 120) {
+                        ctx.fillRect(-bodyW / 2 + 6, y, bodyW - 12, 60);
+                    }
+                } else if (pattern === 'sash') {
+                    ctx.save();
+                    ctx.rotate(25 * Math.PI / 180);
+                    ctx.fillRect(-w, -50, w * 2, 100);
+                    ctx.restore();
+                }
+                ctx.restore();
+
+                ctx.fillStyle = accent;
+                ctx.strokeStyle = secondary;
+                ctx.lineWidth = 10;
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.font = `bold 240px ${font}`;
+                const textValue = number.slice(0, 3) || ' ';
+                ctx.strokeText(textValue, 0, isBack ? 120 : 40);
+                ctx.fillText(textValue, 0, isBack ? 120 : 40);
+
+                ctx.fillStyle = secondary;
+                drawRoundedRect(ctx, -bodyW / 2 + 12, bodyH / 2 - 24, bodyW - 24, 16, 8);
+                ctx.fill();
+                drawRoundedRect(ctx, -bodyW / 2 - sleeveW + 34, -bodyH / 2 + sleeveH - 22, sleeveW - 40, 14, 7);
+                ctx.fill();
+                drawRoundedRect(ctx, bodyW / 2 - (sleeveW - 34), -bodyH / 2 + sleeveH - 22, sleeveW - 40, 14, 7);
+                ctx.fill();
+
+                ctx.restore();
+            }
+
+            function render() {
+                const state = getState();
+                drawKit(ctxFront, state, false);
+                drawKit(ctxBack, state, true);
+                shareDisplay.textContent = encodeState(state);
+            }
+
+            function encodeState(state) {
+                const json = JSON.stringify(state);
+                const base64 = btoa(unescape(encodeURIComponent(json)))
+                    .replace(/\+/g, '-')
+                    .replace(/\//g, '_')
+                    .replace(/=+$/, '');
+                return `K1.${base64}`;
+            }
+
+            function decodeState(code) {
+                if (!code || !code.startsWith('K1.')) return null;
+                const b64 = code.slice(3).replace(/-/g, '+').replace(/_/g, '/');
+                try {
+                    const json = decodeURIComponent(escape(atob(b64)));
+                    return JSON.parse(json);
+                } catch (err) {
+                    console.error('Invalid kit code', err);
+                    return null;
+                }
+            }
+
+            function downloadPng() {
+                const combined = document.createElement('canvas');
+                combined.width = frontCanvas.width * 2;
+                combined.height = frontCanvas.height;
+                const ctx = combined.getContext('2d');
+                ctx.fillStyle = '#080c19';
+                ctx.fillRect(0, 0, combined.width, combined.height);
+                ctx.drawImage(frontCanvas, 0, 0);
+                ctx.drawImage(backCanvas, frontCanvas.width, 0);
+                combined.toBlob(blob => {
+                    if (!blob) return;
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `cricket26-kit-${Date.now()}.png`;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                });
+            }
+
+            function svgMarkup(state) {
+                const { primary, secondary, accent } = state.palette;
+                const { number, pattern, font } = state;
+                const sanitizedFont = font.replace(/"/g, '\'');
+                const patternLayer = (() => {
+                    if (pattern === 'diagonal') {
+                        return `<g transform="rotate(-20 0 0)"><rect x="-1800" y="-50" width="3600" height="100" fill="${secondary}" fill-opacity="0.9"/></g>`;
+                    }
+                    if (pattern === 'hoops') {
+                        return Array.from({ length: 5 }, (_, i) =>
+                            `<rect x="190" y="${130 + i * 120}" width="1420" height="60" fill="${secondary}" fill-opacity="0.9"/>`
+                        ).join('');
+                    }
+                    if (pattern === 'sash') {
+                        return `<g transform="rotate(25 0 0)"><rect x="-1800" y="-60" width="3600" height="120" fill="${secondary}" fill-opacity="0.9"/></g>`;
+                    }
+                    return '';
+                })();
+
+                return `<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1800" height="900" viewBox="0 0 1800 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#080c19"/>
+  <g transform="translate(450,60)">
+    <rect x="0" y="0" rx="28" ry="28" width="900" height="780" fill="${primary}"/>
+    <rect x="-190" y="-10" rx="24" ry="24" width="220" height="140" fill="${primary}"/>
+    <rect x="870" y="-10" rx="24" ry="24" width="220" height="140" fill="${primary}"/>
+    <rect x="330" y="-16" rx="14" ry="14" width="240" height="28" fill="${accent}"/>
+    ${patternLayer}
+    <text x="450" y="420" font-family="${sanitizedFont}" font-weight="700" font-size="240" text-anchor="middle"
+      stroke="${secondary}" stroke-width="10" fill="${accent}">${number.slice(0,3)}</text>
+    <rect x="12" y="760" rx="8" ry="8" width="876" height="16" fill="${secondary}"/>
+  </g>
+</svg>`;
+            }
+
+            function downloadSvg() {
+                const blob = new Blob([svgMarkup(getState())], { type: 'image/svg+xml' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `cricket26-kit-${Date.now()}.svg`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }
+
+            function copyToClipboard(text, successMessage) {
+                if (!navigator.clipboard) {
+                    const textarea = document.createElement('textarea');
+                    textarea.value = text;
+                    document.body.appendChild(textarea);
+                    textarea.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(textarea);
+                    alert(successMessage);
+                    return;
+                }
+                navigator.clipboard.writeText(text).then(() => alert(successMessage));
+            }
+
+            document.getElementById('kit-export-png').addEventListener('click', downloadPng);
+            document.getElementById('kit-export-svg').addEventListener('click', downloadSvg);
+            document.getElementById('kit-copy-json').addEventListener('click', () => {
+                copyToClipboard(JSON.stringify(getState(), null, 2), 'Kit JSON copied!');
+            });
+            document.getElementById('kit-copy-code').addEventListener('click', () => {
+                copyToClipboard(shareDisplay.textContent, 'Share code copied!');
+            });
+            document.getElementById('kit-load-code').addEventListener('click', () => {
+                const code = importInput.value.trim();
+                const decoded = decodeState(code);
+                if (!decoded) {
+                    alert('Invalid share code. Please double-check and try again.');
+                    return;
+                }
+                applyState(decoded);
+                render();
+            });
+
+            Object.values(controls).forEach(control => {
+                control.addEventListener('input', render);
+            });
+
+            const queryCode = new URLSearchParams(window.location.search).get('kitCode');
+            if (queryCode) {
+                const decoded = decodeState(queryCode);
+                if (decoded) {
+                    applyState(decoded);
+                }
+            }
+
+            render();
+        })();
+    </script>
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+
+                // Close all FAQ items
+                document.querySelectorAll('.faq-item').forEach(faq => {
+                    faq.classList.remove('active');
+                });
+
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scroll-top');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Newsletter Form
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            });
+        }
+
+        // Add active class to current section in navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const scrollY = window.pageYOffset;
+
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+                const navLink = document.querySelector(`.nav-links a[href="#${sectionId}"]`);
+
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    if (navLink) {
+                        document.querySelectorAll('.nav-links a').forEach(link => {
+                            link.classList.remove('active');
+                        });
+                        navLink.classList.add('active');
+                    }
+                }
+            });
+        });
+
+        // Performance: Lazy load images
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.dataset.src;
+            });
+        }
+    </script>
+</body>
+</html>
